@@ -3,6 +3,7 @@ layout: post
 title: "What Makes an Awesome List Actually Useful"
 description: "A framework for evaluating curated awesome lists: scope, structure, standards, maintenance, and context. What separates signal from noise in open-source discovery."
 date: 2026-02-12 09:00:00 -0500
+author: Brandon Himpfen
 tags: [Curation, Open Source, Standards]
 ---
 
