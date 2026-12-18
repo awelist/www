@@ -5,9 +5,9 @@
   --text: #0f172a;
   --text-muted: #475569;
   --border: #e2e8f0;
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --accent: #0d9488;
+  --accent-hover: #0f766e;
+  --accent-soft: #f0fdfa;
   --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
   --radius: 14px;
@@ -246,7 +246,7 @@ a {
 .field:focus-within {
   border-color: var(--accent);
   background: var(--surface);
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
 }
 
 .field input,
@@ -321,7 +321,7 @@ a {
 
 .featured-tile:hover {
   transform: translateY(-2px);
-  border-color: #bfdbfe;
+  border-color: #99f6e4;
   box-shadow: var(--shadow-md);
 }
 
@@ -414,7 +414,7 @@ a {
 
 .list-card:hover {
   transform: translateY(-2px);
-  border-color: #bfdbfe;
+  border-color: #99f6e4;
   box-shadow: var(--shadow-md);
 }
 
