@@ -1,14 +1,31 @@
-# Awesome Lists Directory (Updated)
+# Awesome Lists Sync Bundle
 
-Drop-in update package for the Awesome Lists Jekyll site. Your existing `/logo.svg` and `/data/lists.json` are **not** overwritten.
+This bundle contains the manual sync setup for keeping `data/lists.json` in sync with `https://github.com/awelist`.
 
-## Included Files
-- `_layouts/default.html` — Removes unused MDL dependency, fixes broken `<div>` and nested `<main>`, updates `#lists` anchor to `#directory`, adds `defer` to JS, preloads `/data/lists.json` on the homepage.
-- `index.html` — Removes duplicate `<main>`, updates primary repo link to `https://github.com/awelist/awesome`, adds keyboard shortcut hint (`/`), adds `aria-live="polite"` and `aria-hidden="true"` attributes.
-- `assets/app.js` — Removes the ~110 KB duplicated inline `DATA` constant, pre-computes search haystacks and token sets once on load, adds debounced search, `/` focus shortcut, event delegation for chips and pagination, and a **Clear filters** empty-state button.
-- `assets/styles.css` — Clean, responsive stylesheet matching the updated markup without Material Design Lite.
+## Contents
 
-## Optional `data/lists.json` Fixes to Apply
-- Rename `"JavaScript"` to `"Awesome JavaScript"` so it sorts with the rest of the lists.
-- Complete the truncated description for `"Awesome Static Website Services"` (`"...managing static web"`).
-- Clean up mismatched category aliases (e.g., `Awesome Cloud Native` / `Awesome Kubernetes` under `Emerging Tech: Drones & IoT`, and AI/LLM aliases on `Awesome Tailwind CSS` / `Awesome Rails`).
+- `scripts/sync_lists.py` — Python 3.13 script that fetches all public, non-archived repositories from the `awelist` GitHub org, merges any missing ones into `data/lists.json` under `"category": "Uncategorized"`, preserves your curated metadata, and recalculates category counts.
+- `README.md` — These instructions.
+
+## Usage
+
+1. Copy `scripts/sync_lists.py` into your Jekyll repository.
+2. Run locally from the root of your repository (requires Python 3.x; no third-party packages needed):
+
+   ```bash
+   python scripts/sync_lists.py
+   ```
+
+   *(Optional)* Set `GITHUB_TOKEN` in your environment if you hit GitHub API rate limits:
+
+   ```bash
+   export GITHUB_TOKEN="your_token_here"
+   python scripts/sync_lists.py
+   ```
+
+3. Review the new `"category": "Uncategorized"` entries in `data/lists.json`, assign them to the appropriate categories, re-run `python scripts/sync_lists.py` if you want counts refreshed, and commit your changes.
+
+## Notes
+
+- `normalize_url()` strips trailing `/tree/main` and `/tree/master` suffixes so existing entries pointing to a branch aren't duplicated.
+- Add any meta or non-list repositories to `SKIP_REPOS` in `scripts/sync_lists.py`.

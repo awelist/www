@@ -186,12 +186,71 @@
       "icon": "domain"
     },
     {
+      "name": "Uncategorized",
+      "count": 157,
+      "icon": "category"
+    },
+    {
       "name": "Web Optimization",
       "count": 3,
       "icon": "speed"
     }
   ],
   "lists": [
+    {
+      "title": "Assets",
+      "url": "https://github.com/awelist/assets",
+      "description": "Curated list of Assets resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "assets",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Automation",
+      "url": "https://github.com/awelist/automation",
+      "description": "Curated list of Automation resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "automation",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome",
+      "url": "https://github.com/awelist/awesome",
+      "description": "A collection of awesome lists that are about a variety of different topics.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
     {
       "title": "Awesome Aerospace Engineering",
       "url": "https://github.com/awelist/awesome-aerospace-engineering",
@@ -296,7 +355,7 @@
     {
       "title": "Awesome AI Agents",
       "url": "https://github.com/awelist/awesome-ai-agents",
-      "description": "A curated list of frameworks, tools, platforms, and resources for building AI agents \u2014 autonomous or semi-autonomous systems with planning, memory, tool use, and multi-step reasoning.",
+      "description": "A curated list of frameworks, tools, platforms, and resources for building AI agents — autonomous or semi-autonomous systems with planning, memory, tool use, and multi-step reasoning.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
       "featured": false,
@@ -456,6 +515,72 @@
       ]
     },
     {
+      "title": "Awesome Ai Governance",
+      "url": "https://github.com/awelist/awesome-ai-governance",
+      "description": "A curated list of resources for AI governance, algorithmic auditing, AI safety frameworks, bias detection toolkits, model explainability (XAI), compliance monitoring, and ethical AI standards.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ai-governance",
+        "ai",
+        "ai-governance",
+        "artificial-intelligence",
+        "artificial-intelligence-governance",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Ai Hardware",
+      "url": "https://github.com/awelist/awesome-ai-hardware",
+      "description": "A curated list of resources for AI hardware accelerators, neural processing units (NPUs), tensor processing units (TPUs), hardware-level kernel optimization, systolic array architectures, and open-source EDA design flows.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ai-hardware",
+        "ai",
+        "ai-hardware",
+        "artificial-intelligence",
+        "artificial-intelligence-hardware",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Ai In Education",
+      "url": "https://github.com/awelist/awesome-ai-in-education",
+      "description": "A curated list of resources for artificial intelligence in education, intelligent tutoring systems, automated grading, adaptive learning, and pedagogical AI frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ai-in-education",
+        "ai",
+        "ai-education",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "education"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome AI in Healthcare",
       "url": "https://github.com/awelist/awesome-ai-healthcare",
       "description": "A curated list of tools, frameworks, applications, datasets, and resources for AI in healthcare.",
@@ -572,7 +697,7 @@
     {
       "title": "Awesome AI Research Tools",
       "url": "https://github.com/awelist/awesome-ai-research-tools",
-      "description": "Tools, platforms, libraries, and resources to support AI and ML research \u2014 experimentation, literature search, dataset exploration, evaluation, visualization, and reproducibility.",
+      "description": "Tools, platforms, libraries, and resources to support AI and ML research — experimentation, literature search, dataset exploration, evaluation, visualization, and reproducibility.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
       "featured": false,
@@ -701,6 +826,26 @@
       ]
     },
     {
+      "title": "Awesome Api Security",
+      "url": "https://github.com/awelist/awesome-api-security",
+      "description": "A curated list of tools, frameworks, standards, platforms, research, and learning resources for securing APIs.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-api-security",
+        "api",
+        "api-security",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome APIs",
       "url": "https://github.com/awelist/awesome-apis",
       "description": "A curated list of high-quality APIs, SDKs, and developer tools.",
@@ -708,6 +853,88 @@
       "icon": "apps",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Argentina Travel",
+      "url": "https://github.com/awelist/awesome-argentina-travel",
+      "description": "A curated list of resources for traveling in Argentina, covering official portals, transport, region guides, and digital nomad hubs.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-argentina-travel",
+        "argentina",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Assembly",
+      "url": "https://github.com/awelist/awesome-assembly",
+      "description": "A curated list of resources for Assembly language, assemblers, disassemblers, reverse engineering frameworks, instruction set architectures (ISAs), and bare-metal systems programming.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-assembly",
+        "assembly",
+        "assembly-lang",
+        "assembly-language",
+        "assembly-language-programming",
+        "assembly-x86",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Astro",
+      "url": "https://github.com/awelist/awesome-astro",
+      "description": "A curated list of resources for Astro, Island Architecture components, content collections, framework UI integrations, serverless deployment adapters, and developer tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-astro",
+        "astro",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Astrobiology",
+      "url": "https://github.com/awelist/awesome-astrobiology",
+      "description": "A curated list of astrobiology research organizations, datasets, missions, tools, educational resources, and scientific literature exploring the origin, evolution, distribution, and future of life in the universe.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-astrobiology",
+        "astrobiology",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "biology"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -734,6 +961,26 @@
       "icon": "perm_media",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Australia Travel",
+      "url": "https://github.com/awelist/awesome-australia-travel",
+      "description": "A curated list of resources for traveling in Australia, covering official portals, transport, region guides, national parks, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-australia-travel",
+        "australia",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -827,6 +1074,25 @@
       ]
     },
     {
+      "title": "Awesome Biology",
+      "url": "https://github.com/awelist/awesome-biology",
+      "description": "A curated list of resources for computational biology, bioinformatics pipelines, sequence alignment tools, structural biology solvers, evolutionary genetics libraries, and biological network analyzers.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-biology",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "biology"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Bitcoin",
       "url": "https://github.com/awelist/awesome-bitcoin",
       "description": "A curated list of tools, libraries, and resources for Bitcoin, the first and most widely used cryptocurrency.",
@@ -858,6 +1124,28 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Blockchain Gaming",
+      "url": "https://github.com/awelist/awesome-blockchain-gaming",
+      "description": "A curated list of blockchain gaming platforms, infrastructure, tools, protocols, marketplaces, studios, and learning resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-blockchain-gaming",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "blockchain",
+        "blockchain-game",
+        "blockchain-gaming",
+        "gaming"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -908,6 +1196,45 @@
       ]
     },
     {
+      "title": "Awesome Bluesky",
+      "url": "https://github.com/awelist/awesome-bluesky",
+      "description": "A curated list of resources for the Bluesky API, AT Protocol (atproto) Lexicons, Jetstream firehose listeners, custom feed generators, bot frameworks, OAuth2 authentication, and decentralized social tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-bluesky",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "bluesky"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Brazil Travel",
+      "url": "https://github.com/awelist/awesome-brazil-travel",
+      "description": "A curated list of resources for traveling in Brazil, covering official portals, transport, region guides, national parks, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-brazil-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "brazil"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Business Intelligence",
       "url": "https://github.com/awelist/awesome-business-intelligence",
       "description": "A curated list of tools and learning resources for Business Intelligence.",
@@ -952,6 +1279,47 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome C Sharp",
+      "url": "https://github.com/awelist/awesome-c-sharp",
+      "description": "A curated list of resources for C#, .NET runtimes, ASP.NET Core web frameworks, ORMs, dependency injection, async patterns, Roslyn analyzers, and cross-platform desktop UI engines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-c-sharp",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "c-sharp"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Canada Travel",
+      "url": "https://github.com/awelist/awesome-canada-travel",
+      "description": "A curated list of resources, apps, communities, guides, and tools for traveling in Canada — especially helpful for solo travelers, digital nomads, and independent explorers.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-canada-travel",
+        "awesome",
+        "awesome-canada-travel",
+        "awesome-list",
+        "awesome-lists",
+        "canada",
+        "canada-travel",
+        "travel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -1061,6 +1429,46 @@
       ]
     },
     {
+      "title": "Awesome Chile Travel",
+      "url": "https://github.com/awelist/awesome-chile-travel",
+      "description": "A curated list of resources for traveling in Chile, covering official portals, transport, region guides, national parks, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-chile-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "chile"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome China Travel",
+      "url": "https://github.com/awelist/awesome-china-travel",
+      "description": "A curated list of resources for traveling in China, covering official portals, transport, region guides, navigation, and payment systems.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-china-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "china"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome CI",
       "url": "https://github.com/awelist/awesome-ci",
       "description": "A curated list of awesome Continuous Integration (CI) tools, services, workflows, and resources.",
@@ -1086,6 +1494,25 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Circular Economy",
+      "url": "https://github.com/awelist/awesome-circular-economy",
+      "description": "A curated list of resources for circular economy modeling, material flow analysis (MFA), life cycle assessment (LCA), eco-design, industrial symbiosis, and open hardware recycling systems.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-circular-economy",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "circular-economy"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -1177,6 +1604,25 @@
       ]
     },
     {
+      "title": "Awesome Clojure",
+      "url": "https://github.com/awelist/awesome-clojure",
+      "description": "A curated list of resources for Clojure, ClojureScript, web routing, data transformation engines, database tooling, concurrency frameworks, and REPL-driven development.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-clojure",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "clojure"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Cloud",
       "url": "https://github.com/awelist/awesome-cloud",
       "description": "A curated list of cloud platforms, tools, SDKs, infrastructure services, and learning resources.",
@@ -1211,6 +1657,25 @@
       ]
     },
     {
+      "title": "Awesome Cloudflare",
+      "url": "https://github.com/awelist/awesome-cloudflare",
+      "description": "A curated list of resources for the Cloudflare ecosystem, Cloudflare Workers, Pages, KV, Durable Objects, D1, Vectorize, Zero Trust, and edge compute primitives.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-cloudflare",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "cloudflare"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome CMS",
       "url": "https://github.com/awelist/awesome-cms",
       "description": "A curated list of awesome content management systems (CMS), libraries, tools, platforms, and resources.",
@@ -1222,6 +1687,26 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Cobol",
+      "url": "https://github.com/awelist/awesome-cobol",
+      "description": "A curated list of resources for COBOL, open-source compilers, mainframe emulators, database connectivity engines, copybook processing, IDE extensions, and legacy modernization frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-cobol",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "cobol",
+        "cobol-programming"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -1383,6 +1868,26 @@
       ]
     },
     {
+      "title": "Awesome Costa Rica Travel",
+      "url": "https://github.com/awelist/awesome-costa-rica-travel",
+      "description": "A curated list of resources for traveling in Costa Rica, covering official portals, transport, region guides, national parks, and digital nomad resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-costa-rica-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "costa-rica"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome CouchDB",
       "url": "https://github.com/awelist/awesome-couchdb",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for CouchDB, an open-source NoSQL database known for its ease of use, scalability, and master-master replication.",
@@ -1399,6 +1904,69 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Cplusplus",
+      "url": "https://github.com/awelist/awesome-cplusplus",
+      "description": "A curated list of resources for modern C++ (C++11 through C++23/C++26), high-performance build systems, package managers, concurrency frameworks, template metaprogramming, and graphics engines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-cplusplus",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "cplusplus"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Croatia Travel",
+      "url": "https://github.com/awelist/awesome-croatia-travel",
+      "description": "A curated list of resources for traveling in Croatia, covering official portals, transport, region guides, island ferries, national parks, and digital nomad resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-croatia-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "croatia"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Crop Monitoring Detection",
+      "url": "https://github.com/awelist/awesome-crop-monitoring-detection",
+      "description": "A curated list of resources for agricultural crop monitoring, remote sensing, disease detection, and yield estimation platforms.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-crop-monitoring-detection",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "crop",
+        "crop-disease-detection",
+        "crop-monitoring",
+        "crop-monitoring-detection",
+        "crop-monitoring-system",
+        "crops"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -1501,6 +2069,66 @@
       ]
     },
     {
+      "title": "Awesome Czech Republic Travel",
+      "url": "https://github.com/awelist/awesome-czech-republic-travel",
+      "description": "A curated list of resources for traveling in the Czech Republic (Czechia), covering official portals, transport, region guides, national parks, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-czech-republic-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "czech-republic"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome D",
+      "url": "https://github.com/awelist/awesome-d",
+      "description": "A curated list of resources for the D programming language, web frameworks, async I/O engines, meta-programming toolkits, compilers, and game development libraries.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-d",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "d",
+        "d-programming",
+        "d-programming-language"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Dart",
+      "url": "https://github.com/awelist/awesome-dart",
+      "description": "A curated list of resources for Dart, server-side Dart frameworks, web engines, database drivers, state management libraries, code generation toolkits, and FFI interop.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-dart",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "dart"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Data Analytics",
       "url": "https://github.com/awelist/awesome-data-analytics",
       "description": "A curated list of tools, platforms, and frameworks for data analytics.",
@@ -1558,6 +2186,56 @@
         "Linked repo",
         "Core area",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Databases",
+      "url": "https://github.com/awelist/awesome-databases",
+      "description": "A curated list of databases, database engines, tools, frameworks, platforms, learning resources, and communities.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-databases",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "database",
+        "databases",
+        "db"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome De",
+      "url": "https://github.com/awelist/awesome-de",
+      "description": "Eine Sammlung von Awesome-Listen zu einer Vielzahl unterschiedlicher Themen.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-de",
+        "awesome",
+        "cloud",
+        "cybersicherheit",
+        "daten",
+        "kunstliche-intelligenz",
+        "kuratierung",
+        "listen",
+        "open-source",
+        "programmierung",
+        "ressourcen",
+        "softwareentwicklung",
+        "technologie",
+        "web",
+        "wissenschaft"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -1648,13 +2326,52 @@
       ]
     },
     {
+      "title": "Awesome Denmark Travel",
+      "url": "https://github.com/awelist/awesome-denmark-travel",
+      "description": "A curated list of resources for traveling in Denmark, covering official portals, transport, region guides, cycling networks, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-denmark-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "denmark"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Design",
       "url": "https://github.com/awelist/awesome-design",
-      "description": "A curated list of awesome resources, tools, frameworks, and communities for all things design\u2014UI, UX, product, interaction, and beyond.",
+      "description": "A curated list of awesome resources, tools, frameworks, and communities for all things design—UI, UX, product, interaction, and beyond.",
       "category": "Design & UX",
       "icon": "design_services",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Developer Education",
+      "url": "https://github.com/awelist/awesome-developer-education",
+      "description": "A curated list of resources for developer education, engineering onboarding, technical writing, interactive coding platforms, and developer relations (DevRel).",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-developer-education",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "developer-education"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -1688,6 +2405,26 @@
       ]
     },
     {
+      "title": "Awesome Digital Nomads",
+      "url": "https://github.com/awelist/awesome-digital-nomads",
+      "description": "A curated list of awesome resources, tools, communities, and tips for digital nomads who want to embrace a location-independent lifestyle.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-digital-nomads",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "digital-nomad",
+        "digital-nomads"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Digital Rights",
       "url": "https://github.com/awelist/awesome-digital-rights",
       "description": "A curated list of resources, organizations, tools, and readings focused on digital rights, freedom of expression, privacy, access to information, and internet governance.",
@@ -1707,6 +2444,25 @@
       ]
     },
     {
+      "title": "Awesome Digital Twins Cities",
+      "url": "https://github.com/awelist/awesome-digital-twins-cities",
+      "description": "A curated list of resources for urban digital twins, 3D city modeling, spatial data integration, urban simulation engines, and smart city visualization platforms.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-digital-twins-cities",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "digital-twins"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome DigitalOcean",
       "url": "https://github.com/awelist/awesome-digitalocean",
       "description": "A curated list of tools, services, tutorials, and integrations for DigitalOcean.",
@@ -1714,6 +2470,25 @@
       "icon": "cloud",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Discord",
+      "url": "https://github.com/awelist/awesome-discord",
+      "description": "A curated list of resources for the Discord API, Gateway WebSockets, bot frameworks, Embedded App Activities SDK, Slash Commands, interaction UI components, and community moderation tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-discord",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "discord"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -1912,6 +2687,47 @@
       ]
     },
     {
+      "title": "Awesome Educational Content Creation",
+      "url": "https://github.com/awelist/awesome-educational-content-creation",
+      "description": "A curated list of resources for educational content creation, course design frameworks, instructional media production, interactive assessment authoring, and open educational resources (OER).",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-educational-content-creation",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "content-creation",
+        "educational",
+        "educational-content-creation"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Egypt Travel",
+      "url": "https://github.com/awelist/awesome-egypt-travel",
+      "description": "A curated list of resources for traveling in Egypt, covering official government portals, transport, regional antiquities, Nile cruises, and Red Sea coast guides.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-egypt-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "egypt"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Electron",
       "url": "https://github.com/awelist/awesome-electron",
       "description": "A curated list of awesome resources for developing applications with Electron, a framework that allows you to build cross-platform desktop apps using web technologies.",
@@ -1923,6 +2739,26 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Elixir",
+      "url": "https://github.com/awelist/awesome-elixir",
+      "description": "A curated list of resources for Elixir, Phoenix Framework, Erlang BEAM ecosystem, fault-tolerant concurrency, OTP abstractions, and real-time systems.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-elixir",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "elixir",
+        "elixir-lang"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -1960,6 +2796,49 @@
       ]
     },
     {
+      "title": "Awesome Energy Smart Grids",
+      "url": "https://github.com/awelist/awesome-energy-smart-grids",
+      "description": "A curated list of resources for smart grid technology, power system simulation, renewable energy integration, energy management systems (EMS), and microgrid control.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-energy-smart-grids",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "energy",
+        "energy-smart",
+        "smart-grid",
+        "smart-grids"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Environmental Data",
+      "url": "https://github.com/awelist/awesome-environmental-data",
+      "description": "A curated list of resources for environmental data science, satellite Earth observation feeds, climate reanalysis archives, atmospheric telemetry APIs, biodiversity databases, and oceanographic data pipelines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-environmental-data",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "environmental-data",
+        "environmental-data-analysis",
+        "environmental-data-science"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Environmental Engineering",
       "url": "https://github.com/awelist/awesome-environmental-engineering",
       "description": "A curated list of tools, frameworks, resources, and educational content for environmental engineering.",
@@ -1987,6 +2866,36 @@
       ]
     },
     {
+      "title": "Awesome Es",
+      "url": "https://github.com/awelist/awesome-es",
+      "description": "Una colección de listas awesome sobre una gran variedad de temas.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-es",
+        "awesome",
+        "ciberseguridad",
+        "ciencia",
+        "codigo-abierto",
+        "curacion",
+        "datos",
+        "desarrollo",
+        "inteligencia-artificial",
+        "listas",
+        "nube",
+        "programacion",
+        "recursos",
+        "software",
+        "tecnologia",
+        "web"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Ethereum",
       "url": "https://github.com/awelist/awesome-ethereum",
       "description": "A comprehensive list of resources, tools, and development frameworks for Ethereum.",
@@ -2000,6 +2909,27 @@
       ]
     },
     {
+      "title": "Awesome Excel",
+      "url": "https://github.com/awelist/awesome-excel",
+      "description": "A curated list of tools, add-ins, templates, tutorials, formulas, automation tools, learning resources, and communities for Microsoft Excel.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-excel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "excel",
+        "excel-vba",
+        "microsoft-excel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Facebook",
       "url": "https://github.com/awelist/awesome-facebook",
       "description": "A curated list of high-quality tools, libraries, resources, and guides for working with Facebook.",
@@ -2007,6 +2937,29 @@
       "icon": "groups",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Farm Management Systems",
+      "url": "https://github.com/awelist/awesome-farm-management-systems",
+      "description": "A curated list of resources for farm management software, enterprise agricultural platforms, field tracking solutions, and open-source farming management information systems (FMIS).",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-farm-management-systems",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "farm",
+        "farm-management",
+        "farmer",
+        "farmers",
+        "farming"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -2058,6 +3011,26 @@
       ]
     },
     {
+      "title": "Awesome Finland Travel",
+      "url": "https://github.com/awelist/awesome-finland-travel",
+      "description": "A curated list of resources for traveling in Finland, covering official tourism portals, rail transport, regional guides, national parks, and sauna culture.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-finland-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "finland"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome FinTech",
       "url": "https://github.com/awelist/awesome-fintech",
       "description": "A curated list of platforms, APIs, tools, frameworks, standards, and learning resources for Financial Technology.",
@@ -2082,6 +3055,25 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Fleet Management",
+      "url": "https://github.com/awelist/awesome-fleet-management",
+      "description": "A curated list of resources for fleet management platforms, vehicle telematics, GPS tracking systems, ELD compliance engines, and route optimization protocols.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-fleet-management",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "fleet-management"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2133,6 +3125,28 @@
       ]
     },
     {
+      "title": "Awesome For Non Programmers",
+      "url": "https://github.com/awelist/awesome-for-non-programmers",
+      "description": "A curated list of open-source projects, curated collections, and learning resources where non-programmers can make meaningful contributions without writing code.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-for-non-programmers",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-readme",
+        "awesome-resources",
+        "non-programmer",
+        "non-programmers"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Fortran",
       "url": "https://github.com/awelist/awesome-fortran",
       "description": "A curated list of tools and libraries for Fortran.",
@@ -2144,6 +3158,56 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Fr",
+      "url": "https://github.com/awelist/awesome-fr",
+      "description": "Une collection de listes awesome couvrant une grande variété de sujets.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-fr",
+        "awesome",
+        "cloud",
+        "curation",
+        "cybersecurite",
+        "developpement",
+        "donnees",
+        "intelligence-artificielle",
+        "listes",
+        "logiciels",
+        "open-source",
+        "programmation",
+        "ressources",
+        "science",
+        "technologie",
+        "web"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome France Travel",
+      "url": "https://github.com/awelist/awesome-france-travel",
+      "description": "A curated list of resources for traveling in France, covering official tourism portals, rail networks, regional guides, cultural itineraries, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-france-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "france"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2167,6 +3231,28 @@
       "icon": "sports_esports",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Game Physics",
+      "url": "https://github.com/awelist/awesome-game-physics",
+      "description": "A curated list of game physics engines, simulation frameworks, collision detection libraries, educational resources, research papers, and tools for physics-based game development.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-game-physics",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "game",
+        "game-physics",
+        "gaming",
+        "physics"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -2206,6 +3292,47 @@
       "icon": "precision_manufacturing",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Geospatial Gis",
+      "url": "https://github.com/awelist/awesome-geospatial-gis",
+      "description": "A curated list of resources for geospatial data processing, Geographic Information Systems (GIS), spatial database engines, mapping libraries, and spatial analytical frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-geospatial-gis",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "geospatial",
+        "gis"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Germany Travel",
+      "url": "https://github.com/awelist/awesome-germany-travel",
+      "description": "A curated list of resources for traveling in Germany, covering official tourism portals, rail networks, regional guides, cultural highlights, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-germany-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "germany",
+        "germany-travel"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -2325,6 +3452,50 @@
       ]
     },
     {
+      "title": "Awesome Google Analytics",
+      "url": "https://github.com/awelist/awesome-google-analytics",
+      "description": "A curated list of tools, integrations, tutorials, dashboards, APIs, resources, and best practices for Google Analytics.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-google-analytics",
+        "app-analytics",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "google",
+        "google-analytics",
+        "web-analytics"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Google Antigravity",
+      "url": "https://github.com/awelist/awesome-google-antigravity",
+      "description": "A curated list of resources, tools, frameworks, documentation, tutorials, and ecosystem projects related to Google Antigravity and agentic software development.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-google-antigravity",
+        "agentic-software-development",
+        "antigravity",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "google-antigravity",
+        "software-development"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Google Cloud Platform",
       "url": "https://github.com/awelist/awesome-google-cloud-platform",
       "description": "A curated list of tools, SDKs, libraries, and learning resources for Google Cloud Platform.",
@@ -2345,6 +3516,45 @@
       "icon": "account_balance",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Graphql",
+      "url": "https://github.com/awelist/awesome-graphql",
+      "description": "A curated list of GraphQL frameworks, servers, clients, tooling, gateways, schema management platforms, educational resources, and community projects.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-graphql",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "graphql"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Greece Travel",
+      "url": "https://github.com/awelist/awesome-greece-travel",
+      "description": "A curated list of resources for traveling in Greece, covering official tourism portals, ferry networks, regional island groups, ancient historical sites, and remote work options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-greece-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "greece"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -2421,6 +3631,66 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Health Data Interoperability",
+      "url": "https://github.com/awelist/awesome-health-data-interoperability",
+      "description": "A curated list of resources for health data interoperability, HL7 FHIR frameworks, medical data models, clinical vocabulary standards, and health information exchange (HIE) tools.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-health-data-interoperability",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "health-data",
+        "health-data-interoperability"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Health Privacy Compliance",
+      "url": "https://github.com/awelist/awesome-health-privacy-compliance",
+      "description": "A curated list of resources for health data privacy, HIPAA/GDPR compliance frameworks, medical data de-identification, audit logging, and secure clinical software engineering.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-health-privacy-compliance",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "health-compliance",
+        "health-privacy"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Healthcare Analytics",
+      "url": "https://github.com/awelist/awesome-healthcare-analytics",
+      "description": "A curated list of resources for healthcare analytics, clinical data mining, population health intelligence, health outcome modeling, and hospital operations analytics.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-healthcare-analytics",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "healthcare-analysis",
+        "healthcare-analytics"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2517,6 +3787,46 @@
       ]
     },
     {
+      "title": "Awesome Hungary Travel",
+      "url": "https://github.com/awelist/awesome-hungary-travel",
+      "description": "A curated list of resources for traveling in Hungary, covering official tourism portals, rail networks, thermal baths, regional guides, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-hungary-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "hungary"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Iceland Travel",
+      "url": "https://github.com/awelist/awesome-iceland-travel",
+      "description": "A curated list of resources for traveling in Iceland, covering official tourism portals, road and weather conditions, regional guides, national parks, and safety tools.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-iceland-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "iceland"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Icons",
       "url": "https://github.com/awelist/awesome-icons",
       "description": "A curated list of awesome icon packs, libraries, tools, and resources for web and app design.",
@@ -2524,6 +3834,46 @@
       "icon": "design_services",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome India Travel",
+      "url": "https://github.com/awelist/awesome-india-travel",
+      "description": "A curated list of resources for traveling in India, covering official tourism portals, rail networks, digital payments, regional heritage guides, and safety systems.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-india-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "india"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Indonesia Travel",
+      "url": "https://github.com/awelist/awesome-indonesia-travel",
+      "description": "A curated list of resources for traveling in Indonesia, covering official tourism portals, inter-island transport, regional guides, national parks, and digital nomad resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-indonesia-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "indonesia"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -2541,6 +3891,25 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Infrastructure Monitoring",
+      "url": "https://github.com/awelist/awesome-infrastructure-monitoring",
+      "description": "A curated list of resources for infrastructure monitoring, metrics collection engines, open-source observabilities, log management, and system health alert pipelines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-infrastructure-monitoring",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "infrastructure-monitoring"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2604,6 +3973,25 @@
       ]
     },
     {
+      "title": "Awesome Iot For Cities",
+      "url": "https://github.com/awelist/awesome-iot-for-cities",
+      "description": "A curated list of resources for municipal IoT networks, smart city sensor platforms, urban environmental telemetry, smart lighting, and municipal asset monitoring.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-iot-for-cities",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "iot"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome IPFS",
       "url": "https://github.com/awelist/awesome-ipfs",
       "description": "A curated list of resources, tools, and libraries for the InterPlanetary File System (IPFS), a protocol for decentralized storage.",
@@ -2625,6 +4013,74 @@
       ]
     },
     {
+      "title": "Awesome Ireland Travel",
+      "url": "https://github.com/awelist/awesome-ireland-travel",
+      "description": "A curated list of resources for traveling in Ireland, covering official tourism boards, public transit, regional scenic drives, heritage sites, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ireland-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "ireland"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Italy Travel",
+      "url": "https://github.com/awelist/awesome-italy-travel",
+      "description": "A curated list of resources for traveling in Italy, covering official tourism boards, high-speed rail networks, regional guides, cultural sites, and remote work options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-italy-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "italy"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Ja",
+      "url": "https://github.com/awelist/awesome-ja",
+      "description": "さまざまなテーマを網羅した厳選 Awesome リストのコレクションです。",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ja",
+        "awesome",
+        "cloud",
+        "deeta",
+        "gijutsu",
+        "jinkochino",
+        "kagaku",
+        "open-source",
+        "puroguramingu",
+        "risosu",
+        "risuto",
+        "saiba-sekyuriti",
+        "sofutowea",
+        "web"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome JAMstack",
       "url": "https://github.com/awelist/awesome-jamstack",
       "description": "A curated list of awesome tools, resources, services, and guides for building websites and apps with the JAMstack architecture.",
@@ -2636,6 +4092,26 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Japan Travel",
+      "url": "https://github.com/awelist/awesome-japan-travel",
+      "description": "A curated list of resources for traveling in Japan, covering official tourism portals, rail networks, regional itineraries, digital tools, and cultural guides.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-japan-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "japan"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2697,6 +4173,26 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Kenya Travel",
+      "url": "https://github.com/awelist/awesome-kenya-travel",
+      "description": "A curated list of resources for traveling in Kenya, covering official tourism portals, wildlife reserves, national parks, transport, and safety guidelines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-kenya-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "kenya"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2767,6 +4263,26 @@
         "Linked repo",
         "Core area",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Language Learning Tech",
+      "url": "https://github.com/awelist/awesome-language-learning-tech",
+      "description": "A curated list of resources for language learning technology, spaced repetition engines, Computer-Assisted Language Learning (CALL), speech evaluation, and natural language processing for acquisition.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-language-learning-tech",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "language",
+        "language-learning"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2852,6 +4368,46 @@
       ]
     },
     {
+      "title": "Awesome Lists Badges",
+      "url": "https://github.com/awelist/awesome-lists-badges",
+      "description": "Curated list of Awesome Lists Badges resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-lists-badges",
+        "awesome",
+        "awesome-list",
+        "awesome-list-badges",
+        "awesome-lists",
+        "awesome-lists-badges",
+        "badges"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Lists Template",
+      "url": "https://github.com/awelist/awesome-lists-template",
+      "description": "Template to create your own awesome list.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-lists-template",
+        "awesome",
+        "awesome-list",
+        "awesome-list-template",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome LLMOps",
       "url": "https://github.com/awelist/awesome-llmops",
       "description": "Tools, frameworks, platforms, and resources for Large Language Model Operations (LLMOps).",
@@ -2895,6 +4451,26 @@
       ]
     },
     {
+      "title": "Awesome Logistics Tech",
+      "url": "https://github.com/awelist/awesome-logistics-tech",
+      "description": "A curated list of resources for logistics technology, freight management, freight matching protocols, order fulfillment engines, and parcel tracking systems.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-logistics-tech",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "logistics-tech",
+        "logistics-technology"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Lua",
       "url": "https://github.com/awelist/awesome-lua",
       "description": "A curated list of Lua libraries, tools, and game development resources.",
@@ -2928,6 +4504,26 @@
         "Linked repo",
         "Core area",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Malaysia Travel",
+      "url": "https://github.com/awelist/awesome-malaysia-travel",
+      "description": "A curated list of resources for traveling in Malaysia, covering official tourism boards, transport networks, regional guides, national parks, and digital nomad resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-malaysia-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "malaysia"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -2991,6 +4587,27 @@
       ]
     },
     {
+      "title": "Awesome Medical Ai",
+      "url": "https://github.com/awelist/awesome-medical-ai",
+      "description": "A curated list of resources for medical AI, clinical deep learning, medical image analysis, biomedical natural language processing, and diagnostic algorithm frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-medical-ai",
+        "ai",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "medical-ai"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Medium",
       "url": "https://github.com/awelist/awesome-medium",
       "description": "A curated list of awesome tools, tips, extensions, and resources for writers, readers, and publishers on Medium.",
@@ -2998,6 +4615,46 @@
       "icon": "groups",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Mental Health Tech",
+      "url": "https://github.com/awelist/awesome-mental-health-tech",
+      "description": "A curated list of resources for mental health technology, digital therapeutics, behavioral health platforms, mood tracking tools, and digital phenotyping frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-mental-health-tech",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "mental-health",
+        "mental-health-tech"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Mexico Travel",
+      "url": "https://github.com/awelist/awesome-mexico-travel",
+      "description": "A curated list of resources for traveling in Mexico, covering official tourism portals, immigration services, domestic transport networks, archaeological zones, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-mexico-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "mexico"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -3024,6 +4681,47 @@
       "icon": "domain",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Microsoft Teams",
+      "url": "https://github.com/awelist/awesome-microsoft-teams",
+      "description": "A curated list of tools, integrations, apps, automation platforms, developer resources, learning materials, and communities for Microsoft Teams.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-microsoft-teams",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "microsoft",
+        "microsoft-teams"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Ml Engineering",
+      "url": "https://github.com/awelist/awesome-ml-engineering",
+      "description": "A curated list of tools, frameworks, platforms, research, workflows, and learning resources for Machine Learning Engineering.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ml-engineering",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "machine-learning",
+        "machine-learning-engineering",
+        "ml"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -3124,6 +4822,26 @@
       ]
     },
     {
+      "title": "Awesome Morocco Travel",
+      "url": "https://github.com/awelist/awesome-morocco-travel",
+      "description": "A curated list of resources for traveling in Morocco, covering official tourism boards, rail transport, imperial cities, desert excursions, and cultural guides.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-morocco-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "morocco"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Multimodal AI",
       "url": "https://github.com/awelist/awesome-multimodal-ai",
       "description": "Models, tools, libraries, datasets, and resources for multimodal AI across text, image, audio, video, and sensor data.",
@@ -3195,6 +4913,26 @@
       ]
     },
     {
+      "title": "Awesome Netherlands Travel",
+      "url": "https://github.com/awelist/awesome-netherlands-travel",
+      "description": "A curated list of resources for traveling in the Netherlands, covering official tourism boards, train networks, cycling routes, regional guides, and remote work resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-netherlands-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "netherlands"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Neuroscience",
       "url": "https://github.com/awelist/awesome-neuroscience",
       "description": "A curated list of tools, frameworks, datasets, educational resources, and community links for neuroscience.",
@@ -3211,6 +4949,26 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome New Zealand Travel",
+      "url": "https://github.com/awelist/awesome-new-zealand-travel",
+      "description": "A curated list of resources for traveling in New Zealand, covering official tourism portals, transport networks, regional guides, national parks, and biosecurity regulations.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-new-zealand-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "new-zealand"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -3250,6 +5008,26 @@
       ]
     },
     {
+      "title": "Awesome Nim",
+      "url": "https://github.com/awelist/awesome-nim",
+      "description": "A curated list of resources for the Nim programming language, web frameworks, metaprogramming toolkits, numerical computing libraries, GUI frameworks, and C/C++ interop tools.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-nim",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "nim",
+        "nim-lang"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Node.js",
       "url": "https://github.com/awelist/awesome-nodejs",
       "description": "A curated list of awesome Node.js packages and resources to enhance your development experience.",
@@ -3257,6 +5035,26 @@
       "icon": "apps",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Norway Travel",
+      "url": "https://github.com/awelist/awesome-norway-travel",
+      "description": "A curated list of resources for traveling in Norway, covering official tourism boards, scenic railway routes, coastal ferries, fjords, and outdoor safety networks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-norway-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "norway"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -3335,6 +5133,28 @@
       ]
     },
     {
+      "title": "Awesome Online Course Platforms",
+      "url": "https://github.com/awelist/awesome-online-course-platforms",
+      "description": "A curated list of resources for online course platforms, learning management systems (LMS), open-source e-learning software, and digital academy engines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-online-course-platforms",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "online-course",
+        "online-course-platform",
+        "online-course-website",
+        "online-courses"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Online Learning",
       "url": "https://github.com/awelist/awesome-online-learning",
       "description": "A curated list of platforms, tools, and resources for online learning, self-paced education, and digital course delivery.",
@@ -3374,6 +5194,30 @@
       ]
     },
     {
+      "title": "Awesome Open Education Resources",
+      "url": "https://github.com/awelist/awesome-open-education-resources",
+      "description": "A curated list of resources for Open Educational Resources (OER), open textbooks, free courseware, open licensing tools, and OER search engines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-open-education-resources",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "open-education",
+        "open-education-hub",
+        "open-education-resources",
+        "open-educational-resource",
+        "open-educational-resources",
+        "open-educational-ressources"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Open Governance",
       "url": "https://github.com/awelist/awesome-open-governance",
       "description": "Curated list of projects, platforms, and APIs for transparency, civic tech, and global governance",
@@ -3394,6 +5238,27 @@
       "icon": "science",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Open Source Ai Models",
+      "url": "https://github.com/awelist/awesome-open-source-ai-models",
+      "description": "A curated list of resources for open-source AI models, open-weight foundational LLMs, Mixture-of-Experts (MoE) architectures, multimodal vision-language models, reasoning engines, and self-hosted inference runtimes.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-open-source-ai-models",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "open-source",
+        "open-source-ai",
+        "open-source-ai-models"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -3548,6 +5413,46 @@
       ]
     },
     {
+      "title": "Awesome Peru Travel",
+      "url": "https://github.com/awelist/awesome-peru-travel",
+      "description": "A curated list of resources for traveling in Peru, covering official tourism portals, rail networks, Andean trekking routes, Amazon reserves, and cultural heritage guides.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-peru-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "peru"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Philippines Travel",
+      "url": "https://github.com/awelist/awesome-philippines-travel",
+      "description": "A curated list of resources for traveling in the Philippines, covering official tourism portals, digital travel registration, inter-island ferry networks, regional guides, and marine conservation sites.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-philippines-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "philippines"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome PHP",
       "url": "https://github.com/awelist/awesome-php",
       "description": "A curated list of PHP frameworks, libraries, and best practices.",
@@ -3601,6 +5506,26 @@
       ]
     },
     {
+      "title": "Awesome Poland Travel",
+      "url": "https://github.com/awelist/awesome-poland-travel",
+      "description": "A curated list of resources for traveling in Poland, covering official tourism boards, rail transport networks, historic regional guides, national parks, and digital nomad resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-poland-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "poland"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Political Science",
       "url": "https://github.com/awelist/awesome-political-science",
       "description": "Curated academic and open resources related to political systems, theories, and institutions.",
@@ -3608,6 +5533,26 @@
       "icon": "account_balance",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Portugal Travel",
+      "url": "https://github.com/awelist/awesome-portugal-travel",
+      "description": "A curated list of resources for traveling in Portugal, covering official tourism boards, train networks, regional guides, historic towns, and digital nomad options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-portugal-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "portugal"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -3630,6 +5575,69 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Power Bi",
+      "url": "https://github.com/awelist/awesome-power-bi",
+      "description": "A curated list of tools, resources, datasets, templates, learning materials, and communities for Microsoft Power BI.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-power-bi",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "business-intelligence",
+        "microsoft-power-bi",
+        "power-bi"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Powerpoint",
+      "url": "https://github.com/awelist/awesome-powerpoint",
+      "description": "A curated list of tools, templates, add-ins, design resources, automation tools, learning materials, and communities for Microsoft PowerPoint.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-powerpoint",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "microsoft",
+        "microsoft-powerpoint",
+        "powerpoint"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Precision Agriculture",
+      "url": "https://github.com/awelist/awesome-precision-agriculture",
+      "description": "A curated list of resources for precision agriculture, variable rate technology, spatial soil mapping, machine guidance, and site-specific crop management.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-precision-agriculture",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "precision",
+        "precision-agriculture",
+        "precision-farming"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -3672,6 +5680,64 @@
       ]
     },
     {
+      "title": "Awesome Procurement Systems",
+      "url": "https://github.com/awelist/awesome-procurement-systems",
+      "description": "A curated list of resources for procurement systems, e-sourcing tools, purchase order automation, supplier relationship management (SRM), and procure-to-pay (P2P) platforms.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-procurement-systems",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "procurement",
+        "procurement-system"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Product Management",
+      "url": "https://github.com/awelist/awesome-product-management",
+      "description": "A curated list of tools, frameworks, methodologies, platforms, books, communities, and resources for Product Management.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-product-management",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "product-management"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Productivity",
+      "url": "https://github.com/awelist/awesome-productivity",
+      "description": "A curated list of tools, platforms, workflows, frameworks, learning resources, and communities for improving personal and professional productivity.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-productivity",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "productivity"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Prompt Engineering",
       "url": "https://github.com/awelist/awesome-prompt-engineering",
       "description": "Resources, tools, papers, and platforms for prompt engineering in LLMs and generative AI.",
@@ -3694,6 +5760,35 @@
       ]
     },
     {
+      "title": "Awesome Pt",
+      "url": "https://github.com/awelist/awesome-pt",
+      "description": "Uma coleção de listas awesome sobre uma grande variedade de temas.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-pt",
+        "awesome",
+        "ciberseguranca",
+        "ciencia",
+        "codigo-aberto",
+        "curadoria",
+        "dados",
+        "desenvolvimento-de-software",
+        "inteligencia-artificial",
+        "listas",
+        "nuvem",
+        "programacao",
+        "recursos",
+        "tecnologia",
+        "web"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Public Policy",
       "url": "https://github.com/awelist/awesome-public-policy",
       "description": "A curated list of institutions, datasets, and tools for public policy and governance.",
@@ -3710,6 +5805,25 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Public Safety Tech",
+      "url": "https://github.com/awelist/awesome-public-safety-tech",
+      "description": "A curated list of resources for public safety technology, emergency dispatch systems (CAD), disaster response platforms, early warning systems, and first responder communications.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-public-safety-tech",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "public-safety"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -3845,6 +5959,46 @@
       ]
     },
     {
+      "title": "Awesome React",
+      "url": "https://github.com/awelist/awesome-react",
+      "description": "A curated list of resources for React, Next.js framework, state management engines, server components, UI component libraries, routing toolkits, and testing frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-react",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "react",
+        "react-native",
+        "reactjs"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Reddit",
+      "url": "https://github.com/awelist/awesome-reddit",
+      "description": "A curated list of resources for the Reddit Data API, Reddit Developer Platform (Devvit), PRAW, bot frameworks, OAuth2 authentication, moderation tools, and social analytics pipelines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-reddit",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "reddit"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Redis",
       "url": "https://github.com/awelist/awesome-redis",
       "description": "A curated list of tools, libraries, and resources for Redis.",
@@ -3886,6 +6040,74 @@
       ]
     },
     {
+      "title": "Awesome Remote Job Boards",
+      "url": "https://github.com/awelist/awesome-remote-job-boards",
+      "description": "A curated list of remote job boards, distributed work platforms, global hiring marketplaces, and resources for finding remote employment opportunities.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-remote-job-boards",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "career",
+        "digital-nomad",
+        "digital-nomadism",
+        "digital-nomads",
+        "job-search",
+        "remote-job-board",
+        "remote-job-boards",
+        "remote-job-search",
+        "remote-jobs"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Remote Work",
+      "url": "https://github.com/awelist/awesome-remote-work",
+      "description": "A curated list of tools, platforms, resources, communities, and guides for remote work.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-remote-work",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "digital-nomad",
+        "digital-nomadism",
+        "digital-nomads",
+        "remote-work"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Renewable Energy",
+      "url": "https://github.com/awelist/awesome-renewable-energy",
+      "description": "A curated list of resources for renewable energy, solar PV modeling, wind resource assessment, energy storage frameworks, grid integration tools, and open energy datasets.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-renewable-energy",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "renewable-energy"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Robotics",
       "url": "https://github.com/awelist/awesome-robotics",
       "description": "A curated list of tools, frameworks, libraries, and resources for robotics.",
@@ -3893,6 +6115,26 @@
       "icon": "precision_manufacturing",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Romania Travel",
+      "url": "https://github.com/awelist/awesome-romania-travel",
+      "description": "A curated list of resources for traveling in Romania, covering official tourism boards, national rail networks, Transylvanian castles, Carpathian mountain reserves, and digital nomad options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-romania-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "romania"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -3954,6 +6196,29 @@
       ]
     },
     {
+      "title": "Awesome Self Learning",
+      "url": "https://github.com/awelist/awesome-self-learning",
+      "description": "A curated list of platforms, tools, resources, communities, methodologies, and learning materials for self-directed learning.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-self-learning",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "education",
+        "learning",
+        "professional-development",
+        "self-development",
+        "self-learning"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Self Publishing",
       "url": "https://github.com/awelist/awesome-self-publishing",
       "description": "A curated list of awesome tools, resources, communities, and platforms for self-publishing authors.",
@@ -3974,6 +6239,26 @@
       "icon": "campaign",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Serbia Travel",
+      "url": "https://github.com/awelist/awesome-serbia-travel",
+      "description": "A curated list of resources for traveling in Serbia, covering official tourism portals, rail networks, regional heritage guides, national parks, and digital nomad options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-serbia-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "serbia"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -4006,6 +6291,26 @@
       ]
     },
     {
+      "title": "Awesome Singapore Travel",
+      "url": "https://github.com/awelist/awesome-singapore-travel",
+      "description": "A curated list of resources for traveling in Singapore, covering official tourism boards, digital arrival passes, mass rapid transit, green spaces, and cultural hubs.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-singapore-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "singapore"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Smart Cities",
       "url": "https://github.com/awelist/awesome-smart-cities",
       "description": "Platforms and systems for managing urban infrastructure and services.",
@@ -4026,6 +6331,25 @@
       "icon": "currency_bitcoin",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Smart Irrigation",
+      "url": "https://github.com/awelist/awesome-smart-irrigation",
+      "description": "A curated list of resources for smart irrigation controllers, evapotranspiration modeling, automated watering hardware, micro-climate sensing, and water conservation technologies.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-smart-irrigation",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "smart-irrigation"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -4063,6 +6387,129 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Soil Environmental Monitoring",
+      "url": "https://github.com/awelist/awesome-soil-environmental-monitoring",
+      "description": "A curated list of resources for soil health assessment, environmental sensor networks, pedometrics, microclimate logging, and ecological monitoring systems.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-soil-environmental-monitoring",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "soil",
+        "soil-environment",
+        "soil-environmental-monitoring"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Solo Traveler",
+      "url": "https://github.com/awelist/awesome-solo-traveler",
+      "description": "A curated list of awesome resources, tools, blogs, communities, and platforms for solo travelers.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-solo-traveler",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "solo-travel",
+        "solo-traveler",
+        "travel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome South Africa Travel",
+      "url": "https://github.com/awelist/awesome-south-africa-travel",
+      "description": "A curated list of resources for traveling in South Africa, covering official tourism portals, national parks, wildlife reserves, rail journeys, and regional guides.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-south-africa-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "south-africa"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome South Korea Travel",
+      "url": "https://github.com/awelist/awesome-south-korea-travel",
+      "description": "A curated list of resources for traveling in South Korea, covering official tourism boards, digital entry requirements, high-speed rail networks, regional guides, and navigation tools.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-south-korea-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "south-korea",
+        "south-korea-travel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Space Science",
+      "url": "https://github.com/awelist/awesome-space-science",
+      "description": "A curated list of resources for space science, astronomy, astrophysics, orbital mechanics, space weather, astrodynamics toolkits, and open astronomical datasets.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-space-science",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "sapce",
+        "space-science"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Spain Travel",
+      "url": "https://github.com/awelist/awesome-spain-travel",
+      "description": "A curated list of resources for traveling in Spain, covering official tourism boards, high-speed rail networks, regional heritage guides, national parks, and digital nomad options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-spain-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "spain"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -4143,6 +6590,27 @@
       ]
     },
     {
+      "title": "Awesome Student Analytics",
+      "url": "https://github.com/awelist/awesome-student-analytics",
+      "description": "A curated list of resources for student analytics, learning analytics frameworks, educational data mining, early warning systems, and predictive student modeling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-student-analytics",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "student-analysis",
+        "student-analytics",
+        "student-analytics-system"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Substack",
       "url": "https://github.com/awelist/awesome-substack",
       "description": "A curated list of awesome tools, tips, guides, and resources for writers, publishers, and creators using Substack.",
@@ -4174,6 +6642,26 @@
         "Curated",
         "Linked repo",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Supply Chain Analytics",
+      "url": "https://github.com/awelist/awesome-supply-chain-analytics",
+      "description": "A curated list of resources for supply chain analytics, demand forecasting engines, inventory optimization models, network design solvers, and supply chain risk intelligence.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-supply-chain-analytics",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "supply-chain",
+        "supply-chain-analytics"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -4224,6 +6712,45 @@
       ]
     },
     {
+      "title": "Awesome Sustainable Architecture",
+      "url": "https://github.com/awelist/awesome-sustainable-architecture",
+      "description": "A curated list of resources for sustainable architecture, building energy modeling (BEM), embodied carbon calculation, passive house design, mass timber structural analysis, daylight simulation, and green building certification frameworks.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-sustainable-architecture",
+        "architecture",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "sustainable-architecture"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Svelte",
+      "url": "https://github.com/awelist/awesome-svelte",
+      "description": "A curated list of resources for Svelte, SvelteKit framework, fine-grained reactivity engines, Runes, UI component libraries, state management, and developer tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-svelte",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "svelte"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Swarm Drones",
       "url": "https://github.com/awelist/awesome-swarm-drones",
       "description": "Resources for multi-UAV and coordinated drone systems.",
@@ -4245,6 +6772,26 @@
       ]
     },
     {
+      "title": "Awesome Sweden Travel",
+      "url": "https://github.com/awelist/awesome-sweden-travel",
+      "description": "A curated list of resources for traveling in Sweden, covering official tourism portals, rail networks, regional guides, national parks, and the Right of Public Access.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-sweden-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "sweden"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Swift",
       "url": "https://github.com/awelist/awesome-swift",
       "description": "A curated list of awesome Swift frameworks, libraries, and resources.",
@@ -4256,6 +6803,26 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Switzerland Travel",
+      "url": "https://github.com/awelist/awesome-switzerland-travel",
+      "description": "A curated list of resources for traveling in Switzerland, covering official tourism boards, scenic train networks, alpine regions, hiking routes, and safety services.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-switzerland-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "switzerland"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -4307,6 +6874,26 @@
       ]
     },
     {
+      "title": "Awesome Telemedicine",
+      "url": "https://github.com/awelist/awesome-telemedicine",
+      "description": "A curated list of resources for telemedicine platforms, WebRTC clinical video streaming, remote patient monitoring (RPM), store-and-forward systems, and virtual care infrastructure.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-telemedicine",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "telemed",
+        "telemedicine"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Terraform",
       "url": "https://github.com/awelist/awesome-terraform",
       "description": "A curated list of awesome Terraform modules, tools, resources, and learning material.",
@@ -4349,6 +6936,27 @@
       ]
     },
     {
+      "title": "Awesome Thailand Travel",
+      "url": "https://github.com/awelist/awesome-thailand-travel",
+      "description": "A curated list of resources for traveling in Thailand, covering official tourism boards, digital arrival passes, rail networks, regional guides, and marine conservation sites.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-thailand-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "thailand",
+        "thailand-travel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Threat Intelligence",
       "url": "https://github.com/awelist/awesome-threat-intelligence",
       "description": "Threat detection and analysis resources.",
@@ -4369,6 +6977,25 @@
       ]
     },
     {
+      "title": "Awesome Tiktok",
+      "url": "https://github.com/awelist/awesome-tiktok",
+      "description": "A curated list of resources for TikTok API integrations, video processing automation, research scraping toolkits, analytics extraction, live streaming software, and developer tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-tiktok",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "tiktok"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Tokenomics",
       "url": "https://github.com/awelist/awesome-tokenomics",
       "description": "A curated list of tools, frameworks, models, and resources for tokenomics.",
@@ -4382,6 +7009,68 @@
       ]
     },
     {
+      "title": "Awesome Tracking Visibility",
+      "url": "https://github.com/awelist/awesome-tracking-visibility",
+      "description": "A curated list of resources for real-time tracking, supply chain visibility platforms, container tracking APIs, asset tracking IoT networks, and cold chain telemetry.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-tracking-visibility",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "tracking-visibility"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Trade Customs Tech",
+      "url": "https://github.com/awelist/awesome-trade-customs-tech",
+      "description": "A curated list of resources for global trade technology, automated customs clearance, HS code classification engines, trade compliance platforms, and cross-border tariff calculators.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-trade-customs-tech",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "customs",
+        "customstech",
+        "trade-customs",
+        "trade-customs-tech",
+        "trade-tech",
+        "trade-technologies"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel",
+      "url": "https://github.com/awelist/awesome-travel",
+      "description": "A collection of awesome travel-related lists.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel",
+        "tourism",
+        "travel",
+        "traveling",
+        "travelling"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Travel Blogging",
       "url": "https://github.com/awelist/awesome-travel-blogging",
       "description": "A curated list of awesome resources, tools, platforms, and tips for travel bloggers.",
@@ -4389,6 +7078,190 @@
       "icon": "edit_note",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel De",
+      "url": "https://github.com/awelist/awesome-travel-de",
+      "description": "Curated list of Awesome Travel De resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-de"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Es",
+      "url": "https://github.com/awelist/awesome-travel-es",
+      "description": "Curated list of Awesome Travel Es resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-es"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Fr",
+      "url": "https://github.com/awelist/awesome-travel-fr",
+      "description": "Curated list of Awesome Travel Fr resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-fr"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Hacking",
+      "url": "https://github.com/awelist/awesome-travel-hacking",
+      "description": "A curated list of awesome resources, tools, and strategies for travel hacking, designed to help you save money, earn points and miles, and travel the world for less.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-hacking",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "travel-hacking"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Ja",
+      "url": "https://github.com/awelist/awesome-travel-ja",
+      "description": "Curated list of Awesome Travel Ja resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-ja"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Pt",
+      "url": "https://github.com/awelist/awesome-travel-pt",
+      "description": "Curated list of Awesome Travel Pt resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-pt"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Template",
+      "url": "https://github.com/awelist/awesome-travel-template",
+      "description": "Template to create your own awesome travel list.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-template"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Template Country",
+      "url": "https://github.com/awelist/awesome-travel-template-country",
+      "description": "A curated list of resources, guides, tools, and communities for [describe your target audience, e.g. solo travelers / digital nomads / budget travelers] in [Region or Country].",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-template-country",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "travel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Travel Zh",
+      "url": "https://github.com/awelist/awesome-travel-zh",
+      "description": "Curated list of Awesome Travel Zh resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-travel-zh"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Turkey Travel",
+      "url": "https://github.com/awelist/awesome-turkey-travel",
+      "description": "A curated list of resources for traveling in Turkey (Türkiye), covering official tourism portals, electronic visas, high-speed rail networks, regional heritage guides, and digital nomad options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-turkey-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "turkey",
+        "turkiye"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Twitch",
+      "url": "https://github.com/awelist/awesome-twitch",
+      "description": "A curated list of resources for the Twitch API (Helix), EventSub webhooks/WebSockets, Twitch Extensions, chat bot frameworks, stream overlays, OBS integrations, and developer tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-twitch",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "twitch"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -4589,6 +7462,109 @@
       ]
     },
     {
+      "title": "Awesome Ukraine Travel",
+      "url": "https://github.com/awelist/awesome-ukraine-travel",
+      "description": "A curated list of resources for traveling and cultural research in Ukraine, covering official state portals, national rail networks, cultural heritage guides, and diplomatic travel advisories.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-ukraine-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "ukraine"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome United Kingdom Travel",
+      "url": "https://github.com/awelist/awesome-united-kingdom-travel",
+      "description": "A curated list of resources for traveling in the United Kingdom, covering official tourism boards, national rail networks, heritage agencies, regional guides, and safety services.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-united-kingdom-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "uk",
+        "united-kingdom"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome United States Travel",
+      "url": "https://github.com/awelist/awesome-united-states-travel",
+      "description": "A curated list of resources for traveling in the United States, covering official tourism portals, national parks, rail and transit networks, regional guides, and safety services.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-united-states-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "united-states",
+        "united-states-of-america",
+        "usa"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Urban Data Platforms",
+      "url": "https://github.com/awelist/awesome-urban-data-platforms",
+      "description": "A curated list of resources for urban data platforms, municipal open data portals, urban telemetry ingestion, city data governance, and open data portals.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-urban-data-platforms",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "urban-data",
+        "urban-data-platform",
+        "urban-data-science"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Urban Mobility",
+      "url": "https://github.com/awelist/awesome-urban-mobility",
+      "description": "A curated list of resources for urban mobility, public transit data standards, Mobility-as-a-Service (MaaS) frameworks, micromobility protocols, and multi-modal routing engines.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-urban-mobility",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "urban-mobility"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome UX",
       "url": "https://github.com/awelist/awesome-ux",
       "description": "A curated list of awesome resources, tools, and guides for improving User Experience (UX) design.",
@@ -4596,6 +7572,45 @@
       "icon": "design_services",
       "featured": false,
       "aliases": [],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Vercel",
+      "url": "https://github.com/awelist/awesome-vercel",
+      "description": "A curated list of resources for WordPress.com hosted platform, Jetpack services, WordPress.com REST API, Studio local development, Model Context Protocol (MCP) AI integration, VideoPress, and managed hosting tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-vercel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "vercel"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Vietnam Travel",
+      "url": "https://github.com/awelist/awesome-vietnam-travel",
+      "description": "A curated list of resources for traveling in Vietnam, covering official tourism portals, electronic visas, rail networks, regional guides, and digital nomad options.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-vietnam-travel",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-travel",
+        "vietnam"
+      ],
       "signals": [
         "Curated",
         "Linked repo"
@@ -4617,7 +7632,7 @@
     {
       "title": "Awesome VTOL Drones",
       "url": "https://github.com/awelist/awesome-vtol-drones",
-      "description": "A curated list of resources, research, tools, and companies focused on Vertical Take-Off and Landing (VTOL) drones \u2014 combining multirotor agility with fixed-wing efficiency for advanced UAV applications.",
+      "description": "A curated list of resources, research, tools, and companies focused on Vertical Take-Off and Landing (VTOL) drones — combining multirotor agility with fixed-wing efficiency for advanced UAV applications.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
       "featured": false,
@@ -4633,6 +7648,25 @@
         "Linked repo",
         "Core area",
         "Search aliases"
+      ]
+    },
+    {
+      "title": "Awesome Vue",
+      "url": "https://github.com/awelist/awesome-vue",
+      "description": "A curated list of resources for Vue.js, Nuxt framework, Pinia state management, Composition API primitives, UI component libraries, routing toolkits, and developer tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-vue",
+        "awesome",
+        "awesome-list",
+        "vue",
+        "vuejs"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -4748,6 +7782,25 @@
       ]
     },
     {
+      "title": "Awesome Whatsapp",
+      "url": "https://github.com/awelist/awesome-whatsapp",
+      "description": "A curated list of tools, APIs, platforms, automation frameworks, integrations, business solutions, learning resources, and communities for WhatsApp.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-whatsapp",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "whatsapp"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome WordPress",
       "url": "https://github.com/awelist/awesome-wordpress",
       "description": "A curated list of resources for WordPress.",
@@ -4772,6 +7825,47 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Awesome Wordpress.com",
+      "url": "https://github.com/awelist/awesome-wordpress.com",
+      "description": "A curated list of resources for WordPress.com hosted platform, Jetpack services, WordPress.com REST API, Studio local development, Model Context Protocol (MCP) AI integration, VideoPress, and managed hosting tooling.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-wordpress.com",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "wordpress",
+        "wordpress-com"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Awesome Wpo",
+      "url": "https://github.com/awelist/awesome-wpo",
+      "description": "A curated list of awesome resources for optimizing web performance.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-wpo",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "web-optimization",
+        "web-performance",
+        "wpo"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     },
     {
@@ -4814,6 +7908,34 @@
       ]
     },
     {
+      "title": "Awesome Zh",
+      "url": "https://github.com/awelist/awesome-zh",
+      "description": "一个涵盖各种不同主题的精选 Awesome 列表集合。",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "awesome-zh",
+        "awesome",
+        "biancheng",
+        "cloud",
+        "jingxuan",
+        "kaiyuan",
+        "kexue",
+        "liebiao",
+        "rengongzhineng",
+        "ruanjiankaifa",
+        "shuju",
+        "wangluoanquan",
+        "web",
+        "ziyuan"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "Awesome Zig",
       "url": "https://github.com/awelist/awesome-zig",
       "description": "A curated list of tools and learning resources for the Zig programming language.",
@@ -4828,6 +7950,24 @@
       ]
     },
     {
+      "title": "Homepage",
+      "url": "https://github.com/awelist/homepage",
+      "description": "Curated list of Homepage resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "homepage",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
       "title": "JavaScript",
       "url": "https://github.com/awelist/awesome-javascript",
       "description": "A curated list of awesome JavaScript libraries, frameworks, tools, and resources.",
@@ -4839,6 +7979,61 @@
         "Curated",
         "Linked repo",
         "Core area"
+      ]
+    },
+    {
+      "title": "Static",
+      "url": "https://github.com/awelist/static",
+      "description": "Curated list of Static resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "static",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Support",
+      "url": "https://github.com/awelist/support",
+      "description": "Curated list of Support resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "support",
+        "awesome",
+        "awesome-list",
+        "awesome-lists"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
+      ]
+    },
+    {
+      "title": "Www",
+      "url": "https://github.com/awelist/www",
+      "description": "Curated list of Www resources.",
+      "category": "Uncategorized",
+      "icon": "format_list_bulleted",
+      "featured": false,
+      "aliases": [
+        "www",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "open-source"
+      ],
+      "signals": [
+        "Curated",
+        "Linked repo"
       ]
     }
   ]
