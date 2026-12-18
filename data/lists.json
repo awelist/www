@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Awesome Lists",
-    "primaryRepo": "https://github.com/brandonhimpfen/awesome-lists",
+    "primaryRepo": "https://github.com/awelist/awesome-lists",
     "primaryColor": "#49c0b6"
   },
   "categories": [
@@ -194,7 +194,7 @@
   "lists": [
     {
       "title": "Awesome Aerospace Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-aerospace-engineering",
+      "url": "https://github.com/awelist/awesome-aerospace-engineering",
       "description": "A curated list of tools, frameworks, resources, and educational content for aerospace engineering.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -207,7 +207,7 @@
     },
     {
       "title": "Awesome Agricultural Data & Analytics",
-      "url": "https://github.com/brandonhimpfen/awesome-agricultural-data-analytics",
+      "url": "https://github.com/awelist/awesome-agricultural-data-analytics",
       "description": "Platforms for analyzing crop, soil, and weather data.",
       "category": "Agriculture Tech (AgTech)",
       "icon": "agriculture",
@@ -226,7 +226,7 @@
     },
     {
       "title": "Awesome Agricultural Drones",
-      "url": "https://github.com/brandonhimpfen/awesome-agricultural-drones",
+      "url": "https://github.com/awelist/awesome-agricultural-drones",
       "description": "Tools and use cases for drones in agriculture.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -247,7 +247,7 @@
     },
     {
       "title": "Awesome Agricultural Robotics",
-      "url": "https://github.com/brandonhimpfen/awesome-agricultural-robotics",
+      "url": "https://github.com/awelist/awesome-agricultural-robotics",
       "description": "Robots and automation systems for farming tasks.",
       "category": "Agriculture Tech (AgTech)",
       "icon": "agriculture",
@@ -260,7 +260,7 @@
     },
     {
       "title": "Awesome AgTech",
-      "url": "https://github.com/brandonhimpfen/awesome-agtech",
+      "url": "https://github.com/awelist/awesome-agtech",
       "description": "Platforms and tools for modern agriculture systems.",
       "category": "Agriculture Tech (AgTech)",
       "icon": "agriculture",
@@ -273,7 +273,7 @@
     },
     {
       "title": "Awesome AI",
-      "url": "https://github.com/brandonhimpfen/awesome-ai",
+      "url": "https://github.com/awelist/awesome-ai",
       "description": "A general list of resources, libraries, and tools for artificial intelligence.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -295,7 +295,7 @@
     },
     {
       "title": "Awesome AI Agents",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-agents",
+      "url": "https://github.com/awelist/awesome-ai-agents",
       "description": "A curated list of frameworks, tools, platforms, and resources for building AI agents \u2014 autonomous or semi-autonomous systems with planning, memory, tool use, and multi-step reasoning.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -317,7 +317,7 @@
     },
     {
       "title": "Awesome AI Art",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-art",
+      "url": "https://github.com/awelist/awesome-ai-art",
       "description": "A curated list of tools, platforms, datasets, and resources for creating, exploring, and understanding AI-generated art.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -343,7 +343,7 @@
     },
     {
       "title": "Awesome AI Benchmarks & Evaluation",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-benchmarks-evaluation",
+      "url": "https://github.com/awelist/awesome-ai-benchmarks-evaluation",
       "description": "Evaluation tools, benchmark datasets, leaderboards, frameworks, and resources for assessing model performance across reasoning, safety, robustness, multimodality, RAG, LLMs, and traditional ML tasks.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -369,7 +369,7 @@
     },
     {
       "title": "Awesome AI Coding Agents",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-coding-agents",
+      "url": "https://github.com/awelist/awesome-ai-coding-agents",
       "description": "A curated list of frameworks, tools, platforms, and resources for AI coding agents.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -391,7 +391,7 @@
     },
     {
       "title": "Awesome AI Content Pipelines",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-content-pipelines",
+      "url": "https://github.com/awelist/awesome-ai-content-pipelines",
       "description": "A curated list of tools, frameworks, workflows, and resources for building AI-powered content pipelines.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -413,7 +413,7 @@
     },
     {
       "title": "Awesome AI Ethics",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-ethics",
+      "url": "https://github.com/awelist/awesome-ai-ethics",
       "description": "Resources and discussions on the ethical implications of AI, including bias, fairness, and transparency.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -435,7 +435,7 @@
     },
     {
       "title": "Awesome AI for Edge Computing",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-edge-computing",
+      "url": "https://github.com/awelist/awesome-ai-edge-computing",
       "description": "Tools and frameworks for running AI models on edge devices and IoT.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -457,7 +457,7 @@
     },
     {
       "title": "Awesome AI in Healthcare",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-healthcare",
+      "url": "https://github.com/awelist/awesome-ai-healthcare",
       "description": "A curated list of tools, frameworks, applications, datasets, and resources for AI in healthcare.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -483,7 +483,7 @@
     },
     {
       "title": "Awesome AI Infrastructure",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-infrastructure",
+      "url": "https://github.com/awelist/awesome-ai-infrastructure",
       "description": "Resources for building scalable AI infrastructure, including distributed training, MLOps, and model deployment.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -505,7 +505,7 @@
     },
     {
       "title": "Awesome AI Memory Systems",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-memory-systems",
+      "url": "https://github.com/awelist/awesome-ai-memory-systems",
       "description": "A curated list of tools, frameworks, and resources for AI memory systems.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -527,7 +527,7 @@
     },
     {
       "title": "Awesome AI Native Applications",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-native-applications",
+      "url": "https://github.com/awelist/awesome-ai-native-applications",
       "description": "A curated list of AI-native applications. Products and systems built with AI at their core.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -549,7 +549,7 @@
     },
     {
       "title": "Awesome AI Research Papers",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-research-papers",
+      "url": "https://github.com/awelist/awesome-ai-research-papers",
       "description": "A curated list of influential AI research papers and academic resources.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -571,7 +571,7 @@
     },
     {
       "title": "Awesome AI Research Tools",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-research-tools",
+      "url": "https://github.com/awelist/awesome-ai-research-tools",
       "description": "Tools, platforms, libraries, and resources to support AI and ML research \u2014 experimentation, literature search, dataset exploration, evaluation, visualization, and reproducibility.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -597,7 +597,7 @@
     },
     {
       "title": "Awesome AI Safety & Alignment",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-safety-alignment",
+      "url": "https://github.com/awelist/awesome-ai-safety-alignment",
       "description": "Research, frameworks, tools, evaluations, and resources focused on AI alignment, safety, robustness, governance, and responsible development.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -619,7 +619,7 @@
     },
     {
       "title": "Awesome AI Security",
-      "url": "https://github.com/brandonhimpfen/awesome-ai-security",
+      "url": "https://github.com/awelist/awesome-ai-security",
       "description": "Tools, frameworks, benchmarks, research, and resources focused on adversarial attacks, robustness, data poisoning, red teaming, model extraction, jailbreak defense, secure inference, and privacy-preserving AI.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -649,7 +649,7 @@
     },
     {
       "title": "Awesome Altcoins",
-      "url": "https://github.com/brandonhimpfen/awesome-altcoins",
+      "url": "https://github.com/awelist/awesome-altcoins",
       "description": "A collection of resources, tools, and information for alternative cryptocurrencies beyond Bitcoin and Ethereum.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -662,7 +662,7 @@
     },
     {
       "title": "Awesome Amazon",
-      "url": "https://github.com/brandonhimpfen/awesome-amazon",
+      "url": "https://github.com/awelist/awesome-amazon",
       "description": "A curated list of tools, APIs, extensions, guides, and platforms related to Amazon and its ecosystem.",
       "category": "Platforms",
       "icon": "apps",
@@ -675,7 +675,7 @@
     },
     {
       "title": "Awesome Android Development",
-      "url": "https://github.com/brandonhimpfen/awesome-android-development",
+      "url": "https://github.com/awelist/awesome-android-development",
       "description": "A curated list of tools, frameworks, libraries, and resources for Android development.",
       "category": "Mobile Development",
       "icon": "smartphone",
@@ -688,7 +688,7 @@
     },
     {
       "title": "Awesome Angular",
-      "url": "https://github.com/brandonhimpfen/awesome-angular",
+      "url": "https://github.com/awelist/awesome-angular",
       "description": "A curated list of libraries and resources for Angular.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -702,7 +702,7 @@
     },
     {
       "title": "Awesome APIs",
-      "url": "https://github.com/brandonhimpfen/awesome-apis",
+      "url": "https://github.com/awelist/awesome-apis",
       "description": "A curated list of high-quality APIs, SDKs, and developer tools.",
       "category": "Platforms",
       "icon": "apps",
@@ -715,7 +715,7 @@
     },
     {
       "title": "Awesome Audio Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-audio-engineering",
+      "url": "https://github.com/awelist/awesome-audio-engineering",
       "description": "A curated list of tools, workflows, and learning resources for audio engineering.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -728,7 +728,7 @@
     },
     {
       "title": "Awesome Audiovisual",
-      "url": "https://github.com/brandonhimpfen/awesome-audiovisual",
+      "url": "https://github.com/awelist/awesome-audiovisual",
       "description": "A curated list of awesome tools, libraries, frameworks, and resources for working with audiovisual content, including video editing, audio processing, streaming, and multimedia applications.",
       "category": "Media",
       "icon": "perm_media",
@@ -741,7 +741,7 @@
     },
     {
       "title": "Awesome AutoML",
-      "url": "https://github.com/brandonhimpfen/awesome-automl",
+      "url": "https://github.com/awelist/awesome-automl",
       "description": "A curated list of frameworks, platforms, tools, research, and learning resources for Automated Machine Learning (AutoML).",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -763,7 +763,7 @@
     },
     {
       "title": "Awesome AWS",
-      "url": "https://github.com/brandonhimpfen/awesome-aws",
+      "url": "https://github.com/awelist/awesome-aws",
       "description": "A curated list of awesome tools, guides, open-source libraries, and educational resources for Amazon Web Services (AWS).",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -776,7 +776,7 @@
     },
     {
       "title": "Awesome Azure",
-      "url": "https://github.com/brandonhimpfen/awesome-azure",
+      "url": "https://github.com/awelist/awesome-azure",
       "description": "A curated list of awesome tools, resources, libraries, learning materials, and services related to Microsoft Azure.",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -789,7 +789,7 @@
     },
     {
       "title": "Awesome Big Data",
-      "url": "https://github.com/brandonhimpfen/awesome-big-data",
+      "url": "https://github.com/awelist/awesome-big-data",
       "description": "A curated list of frameworks, platforms, and tools for big data systems.",
       "category": "Data & Analytics",
       "icon": "analytics",
@@ -809,7 +809,7 @@
     },
     {
       "title": "Awesome Bioinformatics",
-      "url": "https://github.com/brandonhimpfen/awesome-bioinformatics",
+      "url": "https://github.com/awelist/awesome-bioinformatics",
       "description": "Tools and datasets for biological and genomic data analysis.",
       "category": "Health & Digital Health",
       "icon": "health_and_safety",
@@ -828,7 +828,7 @@
     },
     {
       "title": "Awesome Bitcoin",
-      "url": "https://github.com/brandonhimpfen/awesome-bitcoin",
+      "url": "https://github.com/awelist/awesome-bitcoin",
       "description": "A curated list of tools, libraries, and resources for Bitcoin, the first and most widely used cryptocurrency.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -841,7 +841,7 @@
     },
     {
       "title": "Awesome Blockchain",
-      "url": "https://github.com/brandonhimpfen/awesome-blockchain/tree/main",
+      "url": "https://github.com/awelist/awesome-blockchain/tree/main",
       "description": "A curated list of platforms, protocols, tools, frameworks, and learning resources for blockchain technology.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -862,7 +862,7 @@
     },
     {
       "title": "Awesome Blockchain Protocols",
-      "url": "https://github.com/brandonhimpfen/awesome-blockchain-protocols",
+      "url": "https://github.com/awelist/awesome-blockchain-protocols",
       "description": "A list of various blockchain protocols and frameworks, including Layer 1 and Layer 2 solutions.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -883,7 +883,7 @@
     },
     {
       "title": "Awesome Blogging",
-      "url": "https://github.com/brandonhimpfen/awesome-blogging",
+      "url": "https://github.com/awelist/awesome-blogging",
       "description": "A curated list of awesome tools, resources, platforms, and tips for bloggers of all levels.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -896,7 +896,7 @@
     },
     {
       "title": "Awesome Blogging Monetization",
-      "url": "https://github.com/brandonhimpfen/awesome-blogging-monetization",
+      "url": "https://github.com/awelist/awesome-blogging-monetization",
       "description": "A curated list of tools, platforms, strategies, and resources for blog monetization.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -909,7 +909,7 @@
     },
     {
       "title": "Awesome Business Intelligence",
-      "url": "https://github.com/brandonhimpfen/awesome-business-intelligence",
+      "url": "https://github.com/awelist/awesome-business-intelligence",
       "description": "A curated list of tools and learning resources for Business Intelligence.",
       "category": "Data & Analytics",
       "icon": "analytics",
@@ -929,7 +929,7 @@
     },
     {
       "title": "Awesome Buy Me a Coffee",
-      "url": "https://github.com/brandonhimpfen/awesome-buymeacoffee",
+      "url": "https://github.com/awelist/awesome-buymeacoffee",
       "description": "A curated list of tools, resources, guides, and integrations for creators using Buy Me a Coffee.",
       "category": "Creator Support Platforms",
       "icon": "favorite",
@@ -942,7 +942,7 @@
     },
     {
       "title": "Awesome C",
-      "url": "https://github.com/brandonhimpfen/awesome-c",
+      "url": "https://github.com/awelist/awesome-c",
       "description": "A curated list of C libraries, tools, and learning resources.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -956,7 +956,7 @@
     },
     {
       "title": "Awesome Carbon Accounting & Offsets",
-      "url": "https://github.com/brandonhimpfen/awesome-carbon-accounting-offsets",
+      "url": "https://github.com/awelist/awesome-carbon-accounting-offsets",
       "description": "A curated list of tools, frameworks, datasets, standards, platforms, and projects for carbon accounting, carbon offsetting, and sustainability tracking.",
       "category": "Sustainability and Green Tech",
       "icon": "eco",
@@ -986,7 +986,7 @@
     },
     {
       "title": "Awesome Cassandra",
-      "url": "https://github.com/brandonhimpfen/awesome-cassandra",
+      "url": "https://github.com/awelist/awesome-cassandra",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for Apache Cassandra, a highly scalable, distributed NoSQL database designed for handling large amounts of data across many commodity servers.",
       "category": "Databases",
       "icon": "database",
@@ -1005,7 +1005,7 @@
     },
     {
       "title": "Awesome ChatGPT",
-      "url": "https://github.com/brandonhimpfen/awesome-chatgpt",
+      "url": "https://github.com/awelist/awesome-chatgpt",
       "description": "A curated list of tools, extensions, prompts, projects, and resources for ChatGPT and the OpenAI ecosystem.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -1027,7 +1027,7 @@
     },
     {
       "title": "Awesome ChatGPT Prompts",
-      "url": "https://github.com/brandonhimpfen/awesome-chatgpt-prompts",
+      "url": "https://github.com/awelist/awesome-chatgpt-prompts",
       "description": "A curated list of high-quality ChatGPT prompts for productivity, creativity, learning, development, and fun.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -1049,7 +1049,7 @@
     },
     {
       "title": "Awesome Chemistry",
-      "url": "https://github.com/brandonhimpfen/awesome-chemistry",
+      "url": "https://github.com/awelist/awesome-chemistry",
       "description": "A curated list of resources for chemistry and materials science.",
       "category": "Science",
       "icon": "science",
@@ -1062,7 +1062,7 @@
     },
     {
       "title": "Awesome CI",
-      "url": "https://github.com/brandonhimpfen/awesome-ci",
+      "url": "https://github.com/awelist/awesome-ci",
       "description": "A curated list of awesome Continuous Integration (CI) tools, services, workflows, and resources.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -1076,7 +1076,7 @@
     },
     {
       "title": "Awesome CI/CD",
-      "url": "https://github.com/brandonhimpfen/awesome-cicd",
+      "url": "https://github.com/awelist/awesome-cicd",
       "description": "A curated list of tools and practices for Continuous Integration and Delivery.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -1090,7 +1090,7 @@
     },
     {
       "title": "Awesome Civic Tech",
-      "url": "https://github.com/brandonhimpfen/awesome-civic-tech",
+      "url": "https://github.com/awelist/awesome-civic-tech",
       "description": "Curated list of open source projects, platforms, communities, and tools advancing civic engagement and public service through technology.",
       "category": "Smart Cities & Urban Tech",
       "icon": "location_city",
@@ -1103,7 +1103,7 @@
     },
     {
       "title": "Awesome Civil Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-civil-engineering",
+      "url": "https://github.com/awelist/awesome-civil-engineering",
       "description": "A curated list of tools, frameworks, resources, and educational content for civil engineering.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -1116,7 +1116,7 @@
     },
     {
       "title": "Awesome Classroom Technology",
-      "url": "https://github.com/brandonhimpfen/awesome-classroom-technology",
+      "url": "https://github.com/awelist/awesome-classroom-technology",
       "description": "Tools for in-person and hybrid learning environments.",
       "category": "Education Technology (EdTech)",
       "icon": "school",
@@ -1129,7 +1129,7 @@
     },
     {
       "title": "Awesome Climate Change",
-      "url": "https://github.com/brandonhimpfen/awesome-climate-change",
+      "url": "https://github.com/awelist/awesome-climate-change",
       "description": "Curated resources, projects, data, and tools to understand and address climate change.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -1152,7 +1152,7 @@
     },
     {
       "title": "Awesome Climate Tech",
-      "url": "https://github.com/brandonhimpfen/awesome-climate-tech",
+      "url": "https://github.com/awelist/awesome-climate-tech",
       "description": "A curated list of high-quality resources, startups, tools, and frameworks driving innovation in climate technology.",
       "category": "Sustainability and Green Tech",
       "icon": "eco",
@@ -1178,7 +1178,7 @@
     },
     {
       "title": "Awesome Cloud",
-      "url": "https://github.com/brandonhimpfen/awesome-cloud",
+      "url": "https://github.com/awelist/awesome-cloud",
       "description": "A curated list of cloud platforms, tools, SDKs, infrastructure services, and learning resources.",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -1191,7 +1191,7 @@
     },
     {
       "title": "Awesome Cloud Native",
-      "url": "https://github.com/brandonhimpfen/awesome-cloud-native",
+      "url": "https://github.com/awelist/awesome-cloud-native",
       "description": "Tools and frameworks for cloud-native development.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -1212,7 +1212,7 @@
     },
     {
       "title": "Awesome CMS",
-      "url": "https://github.com/brandonhimpfen/awesome-cms",
+      "url": "https://github.com/awelist/awesome-cms",
       "description": "A curated list of awesome content management systems (CMS), libraries, tools, platforms, and resources.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -1226,7 +1226,7 @@
     },
     {
       "title": "Awesome CodePen",
-      "url": "https://github.com/brandonhimpfen/awesome-codepen",
+      "url": "https://github.com/awelist/awesome-codepen",
       "description": "A curated list of awesome CodePen demos, collections, resources, and inspiration for front-end developers and designers.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -1239,7 +1239,7 @@
     },
     {
       "title": "Awesome Cold Chain Logistics",
-      "url": "https://github.com/brandonhimpfen/awesome-cold-chain-logistics",
+      "url": "https://github.com/awelist/awesome-cold-chain-logistics",
       "description": "Systems for temperature-sensitive goods and transport.",
       "category": "Logistics & Supply Chain",
       "icon": "local_shipping",
@@ -1260,7 +1260,7 @@
     },
     {
       "title": "Awesome ColdFusion",
-      "url": "https://github.com/brandonhimpfen/awesome-coldfusion",
+      "url": "https://github.com/awelist/awesome-coldfusion",
       "description": "A curated list of awesome ColdFusion resources and tips for developers.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -1274,7 +1274,7 @@
     },
     {
       "title": "Awesome Computational Biology",
-      "url": "https://github.com/brandonhimpfen/awesome-computational-biology",
+      "url": "https://github.com/awelist/awesome-computational-biology",
       "description": "A curated list of tools, libraries, datasets, and platforms for computational biology.",
       "category": "Health & Digital Health",
       "icon": "health_and_safety",
@@ -1293,7 +1293,7 @@
     },
     {
       "title": "Awesome Computational Linguistics",
-      "url": "https://github.com/brandonhimpfen/awesome-computational-linguistics",
+      "url": "https://github.com/awelist/awesome-computational-linguistics",
       "description": "A curated list of resources, tools, datasets, papers, and libraries for computational linguistics and NLP.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -1319,7 +1319,7 @@
     },
     {
       "title": "Awesome Computational Mathematics",
-      "url": "https://github.com/brandonhimpfen/awesome-computational-mathematics",
+      "url": "https://github.com/awelist/awesome-computational-mathematics",
       "description": "A curated list of tools, frameworks, libraries, and educational resources for computational mathematics.",
       "category": "Mathematics",
       "icon": "functions",
@@ -1332,7 +1332,7 @@
     },
     {
       "title": "Awesome Computer Vision",
-      "url": "https://github.com/brandonhimpfen/awesome-computer-vision",
+      "url": "https://github.com/awelist/awesome-computer-vision",
       "description": "A list of resources for computer vision, including libraries, frameworks, and datasets.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -1358,7 +1358,7 @@
     },
     {
       "title": "Awesome Consensus Algorithms",
-      "url": "https://github.com/brandonhimpfen/awesome-consensus-algorithms",
+      "url": "https://github.com/awelist/awesome-consensus-algorithms",
       "description": "A comprehensive list of consensus mechanisms and protocols used in decentralized systems (e.g., Proof of Work, Proof of Stake, Raft, Paxos).",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -1371,7 +1371,7 @@
     },
     {
       "title": "Awesome Content Marketing",
-      "url": "https://github.com/brandonhimpfen/awesome-content-marketing",
+      "url": "https://github.com/awelist/awesome-content-marketing",
       "description": "A curated list of tools, platforms, strategies, and resources for content marketing.",
       "category": "Digital Marketing",
       "icon": "campaign",
@@ -1384,7 +1384,7 @@
     },
     {
       "title": "Awesome CouchDB",
-      "url": "https://github.com/brandonhimpfen/awesome-couchdb",
+      "url": "https://github.com/awelist/awesome-couchdb",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for CouchDB, an open-source NoSQL database known for its ease of use, scalability, and master-master replication.",
       "category": "Databases",
       "icon": "database",
@@ -1403,7 +1403,7 @@
     },
     {
       "title": "Awesome Crypto Compliance",
-      "url": "https://github.com/brandonhimpfen/awesome-crypto-compliance",
+      "url": "https://github.com/awelist/awesome-crypto-compliance",
       "description": "A curated list of awesome tools, platforms, frameworks, and resources for regulatory compliance.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -1416,7 +1416,7 @@
     },
     {
       "title": "Awesome Crypto Exchanges",
-      "url": "https://github.com/brandonhimpfen/awesome-crypto-exchanges",
+      "url": "https://github.com/awelist/awesome-crypto-exchanges",
       "description": "A list of centralized and decentralized cryptocurrency exchanges, including trading tools and analytics.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -1429,7 +1429,7 @@
     },
     {
       "title": "Awesome Crypto Mining",
-      "url": "https://github.com/brandonhimpfen/awesome-crypto-mining",
+      "url": "https://github.com/awelist/awesome-crypto-mining",
       "description": "A collection of resources for cryptocurrency mining, including software, hardware, and mining pools.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -1442,7 +1442,7 @@
     },
     {
       "title": "Awesome Crypto Wallets",
-      "url": "https://github.com/brandonhimpfen/awesome-crypto-wallets",
+      "url": "https://github.com/awelist/awesome-crypto-wallets",
       "description": "A curated list of secure and popular cryptocurrency wallets for storing digital assets.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -1455,7 +1455,7 @@
     },
     {
       "title": "Awesome Cryptocurrency",
-      "url": "https://github.com/brandonhimpfen/awesome-cryptocurrency",
+      "url": "https://github.com/awelist/awesome-cryptocurrency",
       "description": "A general list of cryptocurrency resources, including exchanges, wallets, and analytics tools.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -1468,7 +1468,7 @@
     },
     {
       "title": "Awesome CSS",
-      "url": "https://github.com/brandonhimpfen/awesome-css",
+      "url": "https://github.com/awelist/awesome-css",
       "description": "A curated list of awesome CSS frameworks, libraries, tools, resources, and inspiration.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -1482,7 +1482,7 @@
     },
     {
       "title": "Awesome Cybersecurity",
-      "url": "https://github.com/brandonhimpfen/awesome-cybersecurity",
+      "url": "https://github.com/awelist/awesome-cybersecurity",
       "description": "Cybersecurity frameworks and tools.",
       "category": "Privacy, Security & Intelligence",
       "icon": "shield",
@@ -1502,7 +1502,7 @@
     },
     {
       "title": "Awesome Data Analytics",
-      "url": "https://github.com/brandonhimpfen/awesome-data-analytics",
+      "url": "https://github.com/awelist/awesome-data-analytics",
       "description": "A curated list of tools, platforms, and frameworks for data analytics.",
       "category": "Data & Analytics",
       "icon": "analytics",
@@ -1522,7 +1522,7 @@
     },
     {
       "title": "Awesome Data Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-data-engineering",
+      "url": "https://github.com/awelist/awesome-data-engineering",
       "description": "A curated list of tools, platforms, and learning resources for data engineering.",
       "category": "Data & Analytics",
       "icon": "analytics",
@@ -1542,7 +1542,7 @@
     },
     {
       "title": "Awesome Data Science",
-      "url": "https://github.com/brandonhimpfen/awesome-data-science",
+      "url": "https://github.com/awelist/awesome-data-science",
       "description": "A curated list of tools, datasets, workflows, and learning resources for data science.",
       "category": "Data & Analytics",
       "icon": "analytics",
@@ -1562,7 +1562,7 @@
     },
     {
       "title": "Awesome Decentralized Autonomous Organizations (DAOs)",
-      "url": "https://github.com/brandonhimpfen/awesome-daos",
+      "url": "https://github.com/awelist/awesome-daos",
       "description": "A collection of resources for building and participating in decentralized autonomous organizations.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -1575,7 +1575,7 @@
     },
     {
       "title": "Awesome Decentralized Finance (DeFi)",
-      "url": "https://github.com/brandonhimpfen/awesome-defi",
+      "url": "https://github.com/awelist/awesome-defi",
       "description": "Resources and tools for building and understanding decentralized finance applications.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -1588,7 +1588,7 @@
     },
     {
       "title": "Awesome Decentralized Identity (DID)",
-      "url": "https://github.com/brandonhimpfen/awesome-decentralized-identity",
+      "url": "https://github.com/awelist/awesome-decentralized-identity",
       "description": "A list of tools, protocols, and libraries for decentralized identity systems and self-sovereign identity (SSI).",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -1601,7 +1601,7 @@
     },
     {
       "title": "Awesome Decentralized Systems",
-      "url": "https://github.com/brandonhimpfen/awesome-decentralized-systems",
+      "url": "https://github.com/awelist/awesome-decentralized-systems",
       "description": "A curated list of tools, protocols, and resources for building decentralized applications and services.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -1614,7 +1614,7 @@
     },
     {
       "title": "Awesome Deep Learning",
-      "url": "https://github.com/brandonhimpfen/awesome-deep-learning",
+      "url": "https://github.com/awelist/awesome-deep-learning",
       "description": "A curated collection of resources and frameworks for deep learning and neural networks.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -1636,7 +1636,7 @@
     },
     {
       "title": "Awesome DeFi",
-      "url": "https://github.com/brandonhimpfen/awesome-defi",
+      "url": "https://github.com/awelist/awesome-defi",
       "description": "A list of tools, platforms, and resources for the decentralized finance ecosystem.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -1649,7 +1649,7 @@
     },
     {
       "title": "Awesome Design",
-      "url": "https://github.com/brandonhimpfen/awesome-design",
+      "url": "https://github.com/awelist/awesome-design",
       "description": "A curated list of awesome resources, tools, frameworks, and communities for all things design\u2014UI, UX, product, interaction, and beyond.",
       "category": "Design & UX",
       "icon": "design_services",
@@ -1662,7 +1662,7 @@
     },
     {
       "title": "Awesome DevOps",
-      "url": "https://github.com/brandonhimpfen/awesome-devops",
+      "url": "https://github.com/awelist/awesome-devops",
       "description": "A curated list of awesome tools, resources, and best practices in DevOps.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -1676,7 +1676,7 @@
     },
     {
       "title": "Awesome Digital Health",
-      "url": "https://github.com/brandonhimpfen/awesome-digital-health",
+      "url": "https://github.com/awelist/awesome-digital-health",
       "description": "Platforms, tools, and systems for modern healthcare delivery and infrastructure.",
       "category": "Health & Digital Health",
       "icon": "health_and_safety",
@@ -1689,7 +1689,7 @@
     },
     {
       "title": "Awesome Digital Rights",
-      "url": "https://github.com/brandonhimpfen/awesome-digital-rights",
+      "url": "https://github.com/awelist/awesome-digital-rights",
       "description": "A curated list of resources, organizations, tools, and readings focused on digital rights, freedom of expression, privacy, access to information, and internet governance.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -1708,7 +1708,7 @@
     },
     {
       "title": "Awesome DigitalOcean",
-      "url": "https://github.com/brandonhimpfen/awesome-digitalocean",
+      "url": "https://github.com/awelist/awesome-digitalocean",
       "description": "A curated list of tools, services, tutorials, and integrations for DigitalOcean.",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -1721,7 +1721,7 @@
     },
     {
       "title": "Awesome Distributed Databases",
-      "url": "https://github.com/brandonhimpfen/awesome-distributed-databases",
+      "url": "https://github.com/awelist/awesome-distributed-databases",
       "description": "A collection of distributed database technologies and tools, including consensus protocols and replication strategies.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -1740,7 +1740,7 @@
     },
     {
       "title": "Awesome Django",
-      "url": "https://github.com/brandonhimpfen/awesome-django",
+      "url": "https://github.com/awelist/awesome-django",
       "description": "A curated list of packages and resources for Django.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -1754,7 +1754,7 @@
     },
     {
       "title": "Awesome Docker",
-      "url": "https://github.com/brandonhimpfen/awesome-docker",
+      "url": "https://github.com/awelist/awesome-docker",
       "description": "A curated list of Docker tools, images, workflows, and learning resources.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -1768,7 +1768,7 @@
     },
     {
       "title": "Awesome Dribbble",
-      "url": "https://github.com/brandonhimpfen/awesome-dribbble",
+      "url": "https://github.com/awelist/awesome-dribbble",
       "description": "A curated list of awesome tools, tips, profiles, and resources for designers using Dribbble.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -1781,7 +1781,7 @@
     },
     {
       "title": "Awesome Drone Engineers",
-      "url": "https://github.com/brandonhimpfen/awesome-drone-engineers",
+      "url": "https://github.com/awelist/awesome-drone-engineers",
       "description": "A curated list of resources, tools, and communities for drone engineers.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -1801,7 +1801,7 @@
     },
     {
       "title": "Awesome Drone Laws by Country",
-      "url": "https://github.com/brandonhimpfen/awesome-drone-laws-by-country",
+      "url": "https://github.com/awelist/awesome-drone-laws-by-country",
       "description": "A curated list of resources, databases, and official sources on drone laws, regulations, and UAV/UAS policies around the world.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -1826,7 +1826,7 @@
     },
     {
       "title": "Awesome Drone Photography & Cinematography",
-      "url": "https://github.com/brandonhimpfen/awesome-drone-photography-cinematography",
+      "url": "https://github.com/awelist/awesome-drone-photography-cinematography",
       "description": "A curated list of tools, techniques, and workflows for drone photography and cinematography.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -1847,7 +1847,7 @@
     },
     {
       "title": "Awesome E-Government",
-      "url": "https://github.com/brandonhimpfen/awesome-e-government",
+      "url": "https://github.com/awelist/awesome-e-government",
       "description": "A curated list of tools, platforms, policies, and projects that enable digital transformation in public services and governance.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -1860,7 +1860,7 @@
     },
     {
       "title": "Awesome Economics",
-      "url": "https://github.com/brandonhimpfen/awesome-economics",
+      "url": "https://github.com/awelist/awesome-economics",
       "description": "A curated list of datasets, tools, models, institutions, and learning resources for economics.",
       "category": "Business & Economics",
       "icon": "monitoring",
@@ -1879,7 +1879,7 @@
     },
     {
       "title": "Awesome Edge Computing",
-      "url": "https://github.com/brandonhimpfen/awesome-edge-computing",
+      "url": "https://github.com/awelist/awesome-edge-computing",
       "description": "Tools and research for edge devices.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -1900,7 +1900,7 @@
     },
     {
       "title": "Awesome EdTech",
-      "url": "https://github.com/brandonhimpfen/awesome-edtech",
+      "url": "https://github.com/awelist/awesome-edtech",
       "description": "Platforms and tools for digital learning and education systems.",
       "category": "Education Technology (EdTech)",
       "icon": "school",
@@ -1913,7 +1913,7 @@
     },
     {
       "title": "Awesome Electron",
-      "url": "https://github.com/brandonhimpfen/awesome-electron",
+      "url": "https://github.com/awelist/awesome-electron",
       "description": "A curated list of awesome resources for developing applications with Electron, a framework that allows you to build cross-platform desktop apps using web technologies.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -1927,7 +1927,7 @@
     },
     {
       "title": "Awesome Elon Musk",
-      "url": "https://github.com/brandonhimpfen/awesome-elon-musk",
+      "url": "https://github.com/awelist/awesome-elon-musk",
       "description": "A curated list of resources, projects, interviews, documentaries, articles, and communities related to Elon Musk.",
       "category": "Technology Giants",
       "icon": "domain",
@@ -1940,7 +1940,7 @@
     },
     {
       "title": "Awesome Email Marketing",
-      "url": "https://github.com/brandonhimpfen/awesome-email-marketing",
+      "url": "https://github.com/awelist/awesome-email-marketing",
       "description": "A curated list of tools, platforms, strategies, and resources for email marketing.",
       "category": "Digital Marketing",
       "icon": "campaign",
@@ -1961,7 +1961,7 @@
     },
     {
       "title": "Awesome Environmental Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-environmental-engineering",
+      "url": "https://github.com/awelist/awesome-environmental-engineering",
       "description": "A curated list of tools, frameworks, resources, and educational content for environmental engineering.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -1974,7 +1974,7 @@
     },
     {
       "title": "Awesome Erlang",
-      "url": "https://github.com/brandonhimpfen/awesome-erlang",
+      "url": "https://github.com/awelist/awesome-erlang",
       "description": "A curated list of awesome frameworks, libraries, tools, and resources for Erlang programming.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -1988,7 +1988,7 @@
     },
     {
       "title": "Awesome Ethereum",
-      "url": "https://github.com/brandonhimpfen/awesome-ethereum",
+      "url": "https://github.com/awelist/awesome-ethereum",
       "description": "A comprehensive list of resources, tools, and development frameworks for Ethereum.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -2001,7 +2001,7 @@
     },
     {
       "title": "Awesome Facebook",
-      "url": "https://github.com/brandonhimpfen/awesome-facebook",
+      "url": "https://github.com/awelist/awesome-facebook",
       "description": "A curated list of high-quality tools, libraries, resources, and guides for working with Facebook.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -2014,7 +2014,7 @@
     },
     {
       "title": "Awesome FFmpeg",
-      "url": "https://github.com/brandonhimpfen/awesome-ffmpeg",
+      "url": "https://github.com/awelist/awesome-ffmpeg",
       "description": "A curated list of awesome tools, libraries, guides, and resources for FFmpeg, a complete, cross-platform solution to record, convert, and stream audio and video.",
       "category": "Media",
       "icon": "perm_media",
@@ -2027,7 +2027,7 @@
     },
     {
       "title": "Awesome Figma",
-      "url": "https://github.com/brandonhimpfen/awesome-figma",
+      "url": "https://github.com/awelist/awesome-figma",
       "description": "A curated list of awesome Figma plugins, tools, templates, resources, and community links to boost your design workflow.",
       "category": "Design & UX",
       "icon": "design_services",
@@ -2040,7 +2040,7 @@
     },
     {
       "title": "Awesome Finance",
-      "url": "https://github.com/brandonhimpfen/awesome-finance",
+      "url": "https://github.com/awelist/awesome-finance",
       "description": "A curated list of tools, platforms, datasets, libraries, and learning materials for finance.",
       "category": "Business & Economics",
       "icon": "monitoring",
@@ -2059,7 +2059,7 @@
     },
     {
       "title": "Awesome FinTech",
-      "url": "https://github.com/brandonhimpfen/awesome-fintech",
+      "url": "https://github.com/awelist/awesome-fintech",
       "description": "A curated list of platforms, APIs, tools, frameworks, standards, and learning resources for Financial Technology.",
       "category": "Business & Economics",
       "icon": "monitoring",
@@ -2072,7 +2072,7 @@
     },
     {
       "title": "Awesome Flask",
-      "url": "https://github.com/brandonhimpfen/awesome-flask",
+      "url": "https://github.com/awelist/awesome-flask",
       "description": "A curated list of tools and extensions for the Flask web framework.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -2086,7 +2086,7 @@
     },
     {
       "title": "Awesome Flight Controller Software",
-      "url": "https://github.com/brandonhimpfen/awesome-flight-controller-software",
+      "url": "https://github.com/awelist/awesome-flight-controller-software",
       "description": "High-quality flight control software for UAVs.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -2107,7 +2107,7 @@
     },
     {
       "title": "Awesome Flight Log Analysis",
-      "url": "https://github.com/brandonhimpfen/awesome-flight-log-analysis",
+      "url": "https://github.com/awelist/awesome-flight-log-analysis",
       "description": "Tools to analyze UAV and aircraft flight logs.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -2134,7 +2134,7 @@
     },
     {
       "title": "Awesome Fortran",
-      "url": "https://github.com/brandonhimpfen/awesome-fortran",
+      "url": "https://github.com/awelist/awesome-fortran",
       "description": "A curated list of tools and libraries for Fortran.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2148,7 +2148,7 @@
     },
     {
       "title": "Awesome G7",
-      "url": "https://github.com/brandonhimpfen/awesome-g7",
+      "url": "https://github.com/awelist/awesome-g7",
       "description": "A curated list of resources, reports, and analysis related to the G7 (Group of Seven) nations and their policies.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -2161,7 +2161,7 @@
     },
     {
       "title": "Awesome Game Engines",
-      "url": "https://github.com/brandonhimpfen/awesome-game-engines",
+      "url": "https://github.com/awelist/awesome-game-engines",
       "description": "A curated list of game engines, frameworks, tools, and resources for game development.",
       "category": "Gaming Development",
       "icon": "sports_esports",
@@ -2174,7 +2174,7 @@
     },
     {
       "title": "Awesome Generative AI",
-      "url": "https://github.com/brandonhimpfen/awesome-generative-ai",
+      "url": "https://github.com/awelist/awesome-generative-ai",
       "description": "Tools, models, datasets, papers, and resources related to generative artificial intelligence.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -2200,7 +2200,7 @@
     },
     {
       "title": "Awesome Geoengineering",
-      "url": "https://github.com/brandonhimpfen/awesome-geoengineering",
+      "url": "https://github.com/awelist/awesome-geoengineering",
       "description": "A curated list of projects, research, organizations, tools, and resources related to geoengineering.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -2213,7 +2213,7 @@
     },
     {
       "title": "Awesome Ghost",
-      "url": "https://github.com/brandonhimpfen/awesome-ghost",
+      "url": "https://github.com/awelist/awesome-ghost",
       "description": "A curated list of awesome resources, themes, plugins, and tools for the Ghost blogging platform.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -2226,7 +2226,7 @@
     },
     {
       "title": "Awesome GitHub",
-      "url": "https://github.com/brandonhimpfen/awesome-github",
+      "url": "https://github.com/awelist/awesome-github",
       "description": "A curated list of high-quality tools, resources, libraries, and guides for working with GitHub.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -2239,7 +2239,7 @@
     },
     {
       "title": "Awesome GitHub Actions",
-      "url": "https://github.com/brandonhimpfen/awesome-github-actions",
+      "url": "https://github.com/awelist/awesome-github-actions",
       "description": "A curated list of high-quality resources, actions, tools, and workflows for GitHub Actions.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -2253,7 +2253,7 @@
     },
     {
       "title": "Awesome GitHub Pages",
-      "url": "https://github.com/brandonhimpfen/awesome-github-pages",
+      "url": "https://github.com/awelist/awesome-github-pages",
       "description": "A curated list of awesome resources, tools, templates, and tips for using GitHub Pages.",
       "category": "Platforms",
       "icon": "apps",
@@ -2266,7 +2266,7 @@
     },
     {
       "title": "Awesome GitLab",
-      "url": "https://github.com/brandonhimpfen/awesome-gitlab",
+      "url": "https://github.com/awelist/awesome-gitlab",
       "description": "A curated list of tools and workflows for GitLab and DevSecOps.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -2280,7 +2280,7 @@
     },
     {
       "title": "Awesome Global Development",
-      "url": "https://github.com/brandonhimpfen/awesome-global-development",
+      "url": "https://github.com/awelist/awesome-global-development",
       "description": "A curated list of high-quality resources, organizations, data platforms, and tools related to international development, humanitarian work, poverty alleviation, and global equity.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -2299,7 +2299,7 @@
     },
     {
       "title": "Awesome Go",
-      "url": "https://github.com/brandonhimpfen/awesome-go",
+      "url": "https://github.com/awelist/awesome-go",
       "description": "A curated list of awesome Go resources and tips to help you become a more productive and proficient Go developer.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2313,7 +2313,7 @@
     },
     {
       "title": "Awesome Google",
-      "url": "https://github.com/brandonhimpfen/awesome-google",
+      "url": "https://github.com/awelist/awesome-google",
       "description": "A curated list of high-quality resources, tools, APIs, and services related to Google products and technologies.",
       "category": "Technology Giants",
       "icon": "domain",
@@ -2326,7 +2326,7 @@
     },
     {
       "title": "Awesome Google Cloud Platform",
-      "url": "https://github.com/brandonhimpfen/awesome-google-cloud-platform",
+      "url": "https://github.com/awelist/awesome-google-cloud-platform",
       "description": "A curated list of tools, SDKs, libraries, and learning resources for Google Cloud Platform.",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -2339,7 +2339,7 @@
     },
     {
       "title": "Awesome GovTech",
-      "url": "https://github.com/brandonhimpfen/awesome-govtech",
+      "url": "https://github.com/awelist/awesome-govtech",
       "description": "A curated list of platforms and resources for digital government and public sector innovation.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -2352,7 +2352,7 @@
     },
     {
       "title": "Awesome Green Cloud Computing",
-      "url": "https://github.com/brandonhimpfen/awesome-green-cloud-computing",
+      "url": "https://github.com/awelist/awesome-green-cloud-computing",
       "description": "A curated list of awesome tools, resources, frameworks, and educational content focused on Green Cloud Computing.",
       "category": "Sustainability and Green Tech",
       "icon": "eco",
@@ -2378,7 +2378,7 @@
     },
     {
       "title": "Awesome Haskell",
-      "url": "https://github.com/brandonhimpfen/awesome-haskell",
+      "url": "https://github.com/awelist/awesome-haskell",
       "description": "A curated list of awesome Haskell resources and tips.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2392,7 +2392,7 @@
     },
     {
       "title": "Awesome HBase",
-      "url": "https://github.com/brandonhimpfen/awesome-hbase",
+      "url": "https://github.com/awelist/awesome-hbase",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for Apache HBase, a scalable, distributed, and NoSQL database built on top of Hadoop, designed for handling large amounts of data.",
       "category": "Databases",
       "icon": "database",
@@ -2411,7 +2411,7 @@
     },
     {
       "title": "Awesome Headless CMS",
-      "url": "https://github.com/brandonhimpfen/awesome-headless-cms",
+      "url": "https://github.com/awelist/awesome-headless-cms",
       "description": "A curated list of awesome Headless CMS platforms, tools, resources, and guides for decoupled content management.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -2425,7 +2425,7 @@
     },
     {
       "title": "Awesome Heroku",
-      "url": "https://github.com/brandonhimpfen/awesome-heroku",
+      "url": "https://github.com/awelist/awesome-heroku",
       "description": "A curated list of platforms, tools, add-ons, workflows, and learning resources for Heroku.",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -2438,7 +2438,7 @@
     },
     {
       "title": "Awesome Home Automation",
-      "url": "https://github.com/brandonhimpfen/awesome-home-automation",
+      "url": "https://github.com/awelist/awesome-home-automation",
       "description": "Open-source smart home resources.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -2459,7 +2459,7 @@
     },
     {
       "title": "Awesome HTML5",
-      "url": "https://github.com/brandonhimpfen/awesome-html5",
+      "url": "https://github.com/awelist/awesome-html5",
       "description": "A curated list of awesome HTML5 resources, tools, frameworks, and learning materials.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2473,7 +2473,7 @@
     },
     {
       "title": "Awesome Hugging Face",
-      "url": "https://github.com/brandonhimpfen/awesome-hugging-face",
+      "url": "https://github.com/awelist/awesome-hugging-face",
       "description": "A curated list of libraries, models, datasets, tutorials, and tools from and for the Hugging Face ecosystem.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -2499,7 +2499,7 @@
     },
     {
       "title": "Awesome Human Rights",
-      "url": "https://github.com/brandonhimpfen/awesome-human-rights",
+      "url": "https://github.com/awelist/awesome-human-rights",
       "description": "A list of high-quality resources, organizations, tools, and data to support human rights work.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -2518,7 +2518,7 @@
     },
     {
       "title": "Awesome Icons",
-      "url": "https://github.com/brandonhimpfen/awesome-icons",
+      "url": "https://github.com/awelist/awesome-icons",
       "description": "A curated list of awesome icon packs, libraries, tools, and resources for web and app design.",
       "category": "Design & UX",
       "icon": "design_services",
@@ -2531,7 +2531,7 @@
     },
     {
       "title": "Awesome Infrastructure as Code",
-      "url": "https://github.com/brandonhimpfen/awesome-iac",
+      "url": "https://github.com/awelist/awesome-iac",
       "description": "A curated list of awesome tools, frameworks, practices, and resources for Infrastructure as Code (IaC).",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -2545,7 +2545,7 @@
     },
     {
       "title": "Awesome Instagram",
-      "url": "https://github.com/brandonhimpfen/awesome-instagram",
+      "url": "https://github.com/awelist/awesome-instagram",
       "description": "A curated list of high-quality tools, libraries, resources, and guides for working with Instagram.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -2558,7 +2558,7 @@
     },
     {
       "title": "Awesome Internet Freedom",
-      "url": "https://github.com/brandonhimpfen/awesome-internet-freedom",
+      "url": "https://github.com/awelist/awesome-internet-freedom",
       "description": "A curated list of tools, platforms, organizations, and resources that support free, open, and secure access to the internet.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -2571,7 +2571,7 @@
     },
     {
       "title": "Awesome iOS Development",
-      "url": "https://github.com/brandonhimpfen/awesome-ios-development",
+      "url": "https://github.com/awelist/awesome-ios-development",
       "description": "A curated list of tools, frameworks, libraries, and resources for iOS development.",
       "category": "Mobile Development",
       "icon": "smartphone",
@@ -2584,7 +2584,7 @@
     },
     {
       "title": "Awesome IoT",
-      "url": "https://github.com/brandonhimpfen/awesome-iot",
+      "url": "https://github.com/awelist/awesome-iot",
       "description": "Internet of Things platforms, tools, and resources.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -2605,7 +2605,7 @@
     },
     {
       "title": "Awesome IPFS",
-      "url": "https://github.com/brandonhimpfen/awesome-ipfs",
+      "url": "https://github.com/awelist/awesome-ipfs",
       "description": "A curated list of resources, tools, and libraries for the InterPlanetary File System (IPFS), a protocol for decentralized storage.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -2626,7 +2626,7 @@
     },
     {
       "title": "Awesome JAMstack",
-      "url": "https://github.com/brandonhimpfen/awesome-jamstack",
+      "url": "https://github.com/awelist/awesome-jamstack",
       "description": "A curated list of awesome tools, resources, services, and guides for building websites and apps with the JAMstack architecture.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -2640,7 +2640,7 @@
     },
     {
       "title": "Awesome Java",
-      "url": "https://github.com/brandonhimpfen/awesome-java",
+      "url": "https://github.com/awelist/awesome-java",
       "description": "A curated list of awesome frameworks, libraries, tools, and resources for Java programming.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2654,7 +2654,7 @@
     },
     {
       "title": "Awesome Jekyll",
-      "url": "https://github.com/brandonhimpfen/awesome-jekyll",
+      "url": "https://github.com/awelist/awesome-jekyll",
       "description": "A curated list of awesome tools, themes, plugins, and resources for Jekyll.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -2668,7 +2668,7 @@
     },
     {
       "title": "Awesome Journalism",
-      "url": "https://github.com/brandonhimpfen/awesome-journalism",
+      "url": "https://github.com/awelist/awesome-journalism",
       "description": "Curated tools, platforms, and resources for investigative, data, and digital journalism.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -2687,7 +2687,7 @@
     },
     {
       "title": "Awesome Julia",
-      "url": "https://github.com/brandonhimpfen/awesome-julia",
+      "url": "https://github.com/awelist/awesome-julia",
       "description": "A curated list of awesome resources, libraries, tools, and tips for Julia programming.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2701,7 +2701,7 @@
     },
     {
       "title": "Awesome Ko-fi",
-      "url": "https://github.com/brandonhimpfen/awesome-ko-fi",
+      "url": "https://github.com/awelist/awesome-ko-fi",
       "description": "A curated list of awesome tools, resources, guides, and integrations for using Ko-fi.",
       "category": "Creator Support Platforms",
       "icon": "favorite",
@@ -2714,7 +2714,7 @@
     },
     {
       "title": "Awesome Kotlin",
-      "url": "https://github.com/brandonhimpfen/awesome-kotlin",
+      "url": "https://github.com/awelist/awesome-kotlin",
       "description": "A curated list of awesome tools, libraries, frameworks, and resources for Kotlin.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2728,7 +2728,7 @@
     },
     {
       "title": "Awesome Kubernetes",
-      "url": "https://github.com/brandonhimpfen/awesome-kubernetes",
+      "url": "https://github.com/awelist/awesome-kubernetes",
       "description": "Kubernetes tools and projects.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -2749,7 +2749,7 @@
     },
     {
       "title": "Awesome LangChain",
-      "url": "https://github.com/brandonhimpfen/awesome-langchain",
+      "url": "https://github.com/awelist/awesome-langchain",
       "description": "Tools, resources, examples, and projects using LangChain for language-model-powered applications.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -2771,7 +2771,7 @@
     },
     {
       "title": "Awesome Laravel",
-      "url": "https://github.com/brandonhimpfen/awesome-laravel",
+      "url": "https://github.com/awelist/awesome-laravel",
       "description": "A curated list of packages and ecosystem resources for Laravel.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -2785,7 +2785,7 @@
     },
     {
       "title": "Awesome Last-Mile Delivery",
-      "url": "https://github.com/brandonhimpfen/awesome-last-mile-delivery",
+      "url": "https://github.com/awelist/awesome-last-mile-delivery",
       "description": "Platforms and tools for final delivery optimization.",
       "category": "Logistics & Supply Chain",
       "icon": "local_shipping",
@@ -2806,7 +2806,7 @@
     },
     {
       "title": "Awesome Learning Management Systems (LMS)",
-      "url": "https://github.com/brandonhimpfen/awesome-learning-management-systems",
+      "url": "https://github.com/awelist/awesome-learning-management-systems",
       "description": "Tools for managing courses, learners, and content delivery.",
       "category": "Education Technology (EdTech)",
       "icon": "school",
@@ -2819,7 +2819,7 @@
     },
     {
       "title": "Awesome Lidar for Drones",
-      "url": "https://github.com/brandonhimpfen/awesome-lidar-drones",
+      "url": "https://github.com/awelist/awesome-lidar-drones",
       "description": "Resources for Lidar-based UAV tech.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -2840,7 +2840,7 @@
     },
     {
       "title": "Awesome LinkedIn",
-      "url": "https://github.com/brandonhimpfen/awesome-linkedin",
+      "url": "https://github.com/awelist/awesome-linkedin",
       "description": "A curated list of high-quality tools, libraries, resources, and guides for working with LinkedIn.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -2853,7 +2853,7 @@
     },
     {
       "title": "Awesome LLMOps",
-      "url": "https://github.com/brandonhimpfen/awesome-llmops",
+      "url": "https://github.com/awelist/awesome-llmops",
       "description": "Tools, frameworks, platforms, and resources for Large Language Model Operations (LLMOps).",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -2875,7 +2875,7 @@
     },
     {
       "title": "Awesome Logistics",
-      "url": "https://github.com/brandonhimpfen/awesome-logistics",
+      "url": "https://github.com/awelist/awesome-logistics",
       "description": "A curated list of platforms, tools, and technologies for logistics.",
       "category": "Logistics & Supply Chain",
       "icon": "local_shipping",
@@ -2896,7 +2896,7 @@
     },
     {
       "title": "Awesome Lua",
-      "url": "https://github.com/brandonhimpfen/awesome-lua",
+      "url": "https://github.com/awelist/awesome-lua",
       "description": "A curated list of Lua libraries, tools, and game development resources.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2910,7 +2910,7 @@
     },
     {
       "title": "Awesome Machine Learning",
-      "url": "https://github.com/brandonhimpfen/awesome-machine-learning",
+      "url": "https://github.com/awelist/awesome-machine-learning",
       "description": "A comprehensive list of libraries, frameworks, and tools for machine learning.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -2932,7 +2932,7 @@
     },
     {
       "title": "Awesome Malware Analysis",
-      "url": "https://github.com/brandonhimpfen/awesome-malware-analysis",
+      "url": "https://github.com/awelist/awesome-malware-analysis",
       "description": "Tools and labs for analyzing malicious software.",
       "category": "Privacy, Security & Intelligence",
       "icon": "shield",
@@ -2952,7 +2952,7 @@
     },
     {
       "title": "Awesome Mathematics",
-      "url": "https://github.com/brandonhimpfen/awesome-mathematics/tree/main",
+      "url": "https://github.com/awelist/awesome-mathematics/tree/main",
       "description": "A curated list of resources for pure, applied, and computational mathematics.",
       "category": "Mathematics",
       "icon": "functions",
@@ -2965,7 +2965,7 @@
     },
     {
       "title": "Awesome MATLAB",
-      "url": "https://github.com/brandonhimpfen/awesome-matlab/tree/main",
+      "url": "https://github.com/awelist/awesome-matlab/tree/main",
       "description": "A curated list of tools and resources for MATLAB.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -2979,7 +2979,7 @@
     },
     {
       "title": "Awesome Mechanical Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-mechanical-engineering",
+      "url": "https://github.com/awelist/awesome-mechanical-engineering",
       "description": "A curated list of tools, platforms, resources, and educational content for mechanical engineering.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -2992,7 +2992,7 @@
     },
     {
       "title": "Awesome Medium",
-      "url": "https://github.com/brandonhimpfen/awesome-medium",
+      "url": "https://github.com/awelist/awesome-medium",
       "description": "A curated list of awesome tools, tips, extensions, and resources for writers, readers, and publishers on Medium.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -3005,7 +3005,7 @@
     },
     {
       "title": "Awesome Microblogging",
-      "url": "https://github.com/brandonhimpfen/awesome-microblogging",
+      "url": "https://github.com/awelist/awesome-microblogging",
       "description": "A curated list of tools, platforms, resources, and strategies for microblogging.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -3018,7 +3018,7 @@
     },
     {
       "title": "Awesome Microsoft",
-      "url": "https://github.com/brandonhimpfen/awesome-microsoft",
+      "url": "https://github.com/awelist/awesome-microsoft",
       "description": "A curated list of high-quality resources, tools, products, APIs, and communities related to Microsoft technologies and services.",
       "category": "Technology Giants",
       "icon": "domain",
@@ -3031,7 +3031,7 @@
     },
     {
       "title": "Awesome MLOps",
-      "url": "https://github.com/brandonhimpfen/awesome-mlops",
+      "url": "https://github.com/awelist/awesome-mlops",
       "description": "A curated list of tools, frameworks, platforms, and resources for Machine Learning Operations.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -3053,7 +3053,7 @@
     },
     {
       "title": "Awesome Mobile App Architecture",
-      "url": "https://github.com/brandonhimpfen/awesome-mobile-app-architecture",
+      "url": "https://github.com/awelist/awesome-mobile-app-architecture",
       "description": "A curated list of architectural patterns, frameworks, and tools for designing scalable and maintainable mobile applications.",
       "category": "Mobile Development",
       "icon": "smartphone",
@@ -3074,7 +3074,7 @@
     },
     {
       "title": "Awesome Mobile Development",
-      "url": "https://github.com/brandonhimpfen/awesome-mobile-development",
+      "url": "https://github.com/awelist/awesome-mobile-development",
       "description": "A curated list of tools, frameworks, platforms, and resources for mobile development across iOS, Android, and cross-platform ecosystems.",
       "category": "Mobile Development",
       "icon": "smartphone",
@@ -3087,7 +3087,7 @@
     },
     {
       "title": "Awesome Mobile Security",
-      "url": "https://github.com/brandonhimpfen/awesome-mobile-security",
+      "url": "https://github.com/awelist/awesome-mobile-security",
       "description": "A curated list of tools, frameworks, and practices for securing mobile applications across iOS and Android.",
       "category": "Mobile Development",
       "icon": "smartphone",
@@ -3106,7 +3106,7 @@
     },
     {
       "title": "Awesome MongoDB",
-      "url": "https://github.com/brandonhimpfen/awesome-mongodb",
+      "url": "https://github.com/awelist/awesome-mongodb",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for MongoDB, a NoSQL document database designed for modern application development.",
       "category": "Databases",
       "icon": "database",
@@ -3125,7 +3125,7 @@
     },
     {
       "title": "Awesome Multimodal AI",
-      "url": "https://github.com/brandonhimpfen/awesome-multimodal-ai",
+      "url": "https://github.com/awelist/awesome-multimodal-ai",
       "description": "Models, tools, libraries, datasets, and resources for multimodal AI across text, image, audio, video, and sensor data.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3151,7 +3151,7 @@
     },
     {
       "title": "Awesome MySQL",
-      "url": "https://github.com/brandonhimpfen/awesome-mysql",
+      "url": "https://github.com/awelist/awesome-mysql",
       "description": "A curated list of awesome frameworks, libraries, tools, and resources for MySQL, a popular open-source relational database management system.",
       "category": "Databases",
       "icon": "database",
@@ -3170,7 +3170,7 @@
     },
     {
       "title": "Awesome Natural Language Processing (NLP)",
-      "url": "https://github.com/brandonhimpfen/awesome-nlp",
+      "url": "https://github.com/awelist/awesome-nlp",
       "description": "Tools, libraries, and datasets for NLP and text analysis.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3196,7 +3196,7 @@
     },
     {
       "title": "Awesome Neuroscience",
-      "url": "https://github.com/brandonhimpfen/awesome-neuroscience",
+      "url": "https://github.com/awelist/awesome-neuroscience",
       "description": "A curated list of tools, frameworks, datasets, educational resources, and community links for neuroscience.",
       "category": "Science",
       "icon": "science",
@@ -3215,7 +3215,7 @@
     },
     {
       "title": "Awesome Next.js",
-      "url": "https://github.com/brandonhimpfen/awesome-next.js",
+      "url": "https://github.com/awelist/awesome-next.js",
       "description": "A curated list of tools, templates, and resources for Next.js.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -3229,7 +3229,7 @@
     },
     {
       "title": "Awesome NFT Development",
-      "url": "https://github.com/brandonhimpfen/awesome-nft-development",
+      "url": "https://github.com/awelist/awesome-nft-development",
       "description": "Tools, frameworks, standards, tutorials, and platforms for developing NFTs.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3251,7 +3251,7 @@
     },
     {
       "title": "Awesome Node.js",
-      "url": "https://github.com/brandonhimpfen/awesome-nodejs",
+      "url": "https://github.com/awelist/awesome-nodejs",
       "description": "A curated list of awesome Node.js packages and resources to enhance your development experience.",
       "category": "Platforms",
       "icon": "apps",
@@ -3264,7 +3264,7 @@
     },
     {
       "title": "Awesome npm",
-      "url": "https://github.com/brandonhimpfen/awesome-npm",
+      "url": "https://github.com/awelist/awesome-npm",
       "description": "A curated list of awesome npm resources, tips, and best practices.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3278,7 +3278,7 @@
     },
     {
       "title": "Awesome OCaml",
-      "url": "https://github.com/brandonhimpfen/awesome-ocaml",
+      "url": "https://github.com/awelist/awesome-ocaml",
       "description": "A curated list of awesome frameworks, libraries, tools, and resources for the OCaml programming language.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3292,7 +3292,7 @@
     },
     {
       "title": "Awesome Oceanography",
-      "url": "https://github.com/brandonhimpfen/awesome-oceanography",
+      "url": "https://github.com/awelist/awesome-oceanography",
       "description": "A curated list of awesome resources, tools, data, and organizations for the study and exploration of the ocean.",
       "category": "Science",
       "icon": "science",
@@ -3311,7 +3311,7 @@
     },
     {
       "title": "Awesome On-Chain Analytics",
-      "url": "https://github.com/brandonhimpfen/awesome-on-chain-analytics",
+      "url": "https://github.com/awelist/awesome-on-chain-analytics",
       "description": "A curated list of tools, platforms, datasets, and resources for on-chain analytics.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -3336,7 +3336,7 @@
     },
     {
       "title": "Awesome Online Learning",
-      "url": "https://github.com/brandonhimpfen/awesome-online-learning",
+      "url": "https://github.com/awelist/awesome-online-learning",
       "description": "A curated list of platforms, tools, and resources for online learning, self-paced education, and digital course delivery.",
       "category": "Education Technology (EdTech)",
       "icon": "school",
@@ -3349,7 +3349,7 @@
     },
     {
       "title": "Awesome Open Data",
-      "url": "https://github.com/brandonhimpfen/awesome-open-data",
+      "url": "https://github.com/awelist/awesome-open-data",
       "description": "Curated list of high-quality open data resources, tools, platforms, and projects across domains.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -3375,7 +3375,7 @@
     },
     {
       "title": "Awesome Open Governance",
-      "url": "https://github.com/brandonhimpfen/awesome-open-governance",
+      "url": "https://github.com/awelist/awesome-open-governance",
       "description": "Curated list of projects, platforms, and APIs for transparency, civic tech, and global governance",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -3388,7 +3388,7 @@
     },
     {
       "title": "Awesome Open Science",
-      "url": "https://github.com/brandonhimpfen/awesome-open-science",
+      "url": "https://github.com/awelist/awesome-open-science",
       "description": "A curated list of tools, platforms, resources, and communities that promote open science.",
       "category": "Science",
       "icon": "science",
@@ -3401,7 +3401,7 @@
     },
     {
       "title": "Awesome Open Source Drone Firmware",
-      "url": "https://github.com/brandonhimpfen/awesome-open-source-drone-firmware",
+      "url": "https://github.com/awelist/awesome-open-source-drone-firmware",
       "description": "Open-source drone firmware and flight controllers.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -3422,7 +3422,7 @@
     },
     {
       "title": "Awesome Open Source Math Tools",
-      "url": "https://github.com/brandonhimpfen/awesome-open-source-math-tools",
+      "url": "https://github.com/awelist/awesome-open-source-math-tools",
       "description": "A curated list of open-source tools, libraries, and resources for mathematical computations.",
       "category": "Mathematics",
       "icon": "functions",
@@ -3435,7 +3435,7 @@
     },
     {
       "title": "Awesome Open Source Space Data APIs",
-      "url": "https://github.com/brandonhimpfen/awesome-open-source-space-data-apis",
+      "url": "https://github.com/awelist/awesome-open-source-space-data-apis",
       "description": "A curated list of open source APIs, tools, and resources for accessing and analyzing space-related data.",
       "category": "Space Technology",
       "icon": "rocket_launch",
@@ -3454,7 +3454,7 @@
     },
     {
       "title": "Awesome OpenAI",
-      "url": "https://github.com/brandonhimpfen/awesome-openai",
+      "url": "https://github.com/awelist/awesome-openai",
       "description": "OpenAI tools, APIs, research, SDKs, and community resources.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3476,7 +3476,7 @@
     },
     {
       "title": "Awesome OSINT",
-      "url": "https://github.com/brandonhimpfen/awesome-osint",
+      "url": "https://github.com/awelist/awesome-osint",
       "description": "Open-source intelligence tools and techniques.",
       "category": "Privacy, Security & Intelligence",
       "icon": "shield",
@@ -3496,7 +3496,7 @@
     },
     {
       "title": "Awesome Patreon",
-      "url": "https://github.com/brandonhimpfen/awesome-patreon",
+      "url": "https://github.com/awelist/awesome-patreon",
       "description": "A curated list of awesome tools, resources, guides, and integrations for creators using Patreon.",
       "category": "Creator Support Platforms",
       "icon": "favorite",
@@ -3509,7 +3509,7 @@
     },
     {
       "title": "Awesome Payments",
-      "url": "https://github.com/brandonhimpfen/awesome-payments",
+      "url": "https://github.com/awelist/awesome-payments",
       "description": "A curated list of platforms, APIs, tools, standards, and learning resources for payments.",
       "category": "Business & Economics",
       "icon": "monitoring",
@@ -3522,7 +3522,7 @@
     },
     {
       "title": "Awesome Peer-to-Peer (P2P) Networks",
-      "url": "https://github.com/brandonhimpfen/awesome-p2p-networks",
+      "url": "https://github.com/awelist/awesome-p2p-networks",
       "description": "Resources and tools for building and understanding peer-to-peer networks.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -3535,7 +3535,7 @@
     },
     {
       "title": "Awesome Perl",
-      "url": "https://github.com/brandonhimpfen/awesome-perl",
+      "url": "https://github.com/awelist/awesome-perl",
       "description": "A curated list of awesome frameworks, libraries, tools, and resources for the Perl programming language.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3549,7 +3549,7 @@
     },
     {
       "title": "Awesome PHP",
-      "url": "https://github.com/brandonhimpfen/awesome-php",
+      "url": "https://github.com/awelist/awesome-php",
       "description": "A curated list of PHP frameworks, libraries, and best practices.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3563,7 +3563,7 @@
     },
     {
       "title": "Awesome Physics",
-      "url": "https://github.com/brandonhimpfen/awesome-physics",
+      "url": "https://github.com/awelist/awesome-physics",
       "description": "A curated list of resources for physics research and education.",
       "category": "Science",
       "icon": "science",
@@ -3576,7 +3576,7 @@
     },
     {
       "title": "Awesome Pinterest",
-      "url": "https://github.com/brandonhimpfen/awesome-pinterest",
+      "url": "https://github.com/awelist/awesome-pinterest",
       "description": "A curated list of high-quality tools, resources, guides, and communities for Pinterest marketers, creators, and enthusiasts.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -3589,7 +3589,7 @@
     },
     {
       "title": "Awesome Podcasting Tools",
-      "url": "https://github.com/brandonhimpfen/awesome-podcasting-tools",
+      "url": "https://github.com/awelist/awesome-podcasting-tools",
       "description": "A curated list of tools, platforms, resources, and tips for podcasting.",
       "category": "Media",
       "icon": "perm_media",
@@ -3602,7 +3602,7 @@
     },
     {
       "title": "Awesome Political Science",
-      "url": "https://github.com/brandonhimpfen/awesome-political-science",
+      "url": "https://github.com/awelist/awesome-political-science",
       "description": "Curated academic and open resources related to political systems, theories, and institutions.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -3615,7 +3615,7 @@
     },
     {
       "title": "Awesome PostgreSQL",
-      "url": "https://github.com/brandonhimpfen/awesome-postgresql",
+      "url": "https://github.com/awelist/awesome-postgresql",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for PostgreSQL, an advanced open-source relational database system known for its performance, extensibility, and SQL compliance.",
       "category": "Databases",
       "icon": "database",
@@ -3634,7 +3634,7 @@
     },
     {
       "title": "Awesome Privacy",
-      "url": "https://github.com/brandonhimpfen/awesome-privacy",
+      "url": "https://github.com/awelist/awesome-privacy",
       "description": "Tools and knowledge to protect your digital privacy.",
       "category": "Privacy, Security & Intelligence",
       "icon": "shield",
@@ -3654,7 +3654,7 @@
     },
     {
       "title": "Awesome Privacy Coins",
-      "url": "https://github.com/brandonhimpfen/awesome-privacy-coins",
+      "url": "https://github.com/awelist/awesome-privacy-coins",
       "description": "Resources and tools focused on privacy-oriented cryptocurrencies (e.g., Monero, Zcash).",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -3673,7 +3673,7 @@
     },
     {
       "title": "Awesome Prompt Engineering",
-      "url": "https://github.com/brandonhimpfen/awesome-prompt-engineering",
+      "url": "https://github.com/awelist/awesome-prompt-engineering",
       "description": "Resources, tools, papers, and platforms for prompt engineering in LLMs and generative AI.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3695,7 +3695,7 @@
     },
     {
       "title": "Awesome Public Policy",
-      "url": "https://github.com/brandonhimpfen/awesome-public-policy",
+      "url": "https://github.com/awelist/awesome-public-policy",
       "description": "A curated list of institutions, datasets, and tools for public policy and governance.",
       "category": "Politics & Society",
       "icon": "account_balance",
@@ -3714,7 +3714,7 @@
     },
     {
       "title": "Awesome PureScript",
-      "url": "https://github.com/brandonhimpfen/awesome-purescript",
+      "url": "https://github.com/awelist/awesome-purescript",
       "description": "A curated list of awesome PureScript resources, libraries, tools, and tips.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3728,7 +3728,7 @@
     },
     {
       "title": "Awesome Python",
-      "url": "https://github.com/brandonhimpfen/awesome-python",
+      "url": "https://github.com/awelist/awesome-python",
       "description": "A curated list of awesome frameworks, libraries, tools, and resources for Python programming.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3742,7 +3742,7 @@
     },
     {
       "title": "Awesome QA",
-      "url": "https://github.com/brandonhimpfen/awesome-qa",
+      "url": "https://github.com/awelist/awesome-qa",
       "description": "A curated list of Quality Assurance (QA) tools and resources.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -3756,7 +3756,7 @@
     },
     {
       "title": "Awesome Quantum Computing",
-      "url": "https://github.com/brandonhimpfen/awesome-quantum-computing",
+      "url": "https://github.com/awelist/awesome-quantum-computing",
       "description": "A curated list of awesome libraries, learning resources, frameworks, and tools for quantum computing.",
       "category": "Quantum Computing",
       "icon": "blur_on",
@@ -3769,7 +3769,7 @@
     },
     {
       "title": "Awesome Quantum Programming Frameworks",
-      "url": "https://github.com/brandonhimpfen/awesome-quantum-programming-frameworks",
+      "url": "https://github.com/awelist/awesome-quantum-programming-frameworks",
       "description": "A curated list of frameworks, tools, libraries, and resources for quantum programming.",
       "category": "Quantum Computing",
       "icon": "blur_on",
@@ -3782,7 +3782,7 @@
     },
     {
       "title": "Awesome R",
-      "url": "https://github.com/brandonhimpfen/awesome-r",
+      "url": "https://github.com/awelist/awesome-r",
       "description": "A curated list of awesome R frameworks, libraries, tools, and resources for data analysis, statistics, and visualization.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3802,7 +3802,7 @@
     },
     {
       "title": "Awesome RAG (Retrieval-Augmented Generation)",
-      "url": "https://github.com/brandonhimpfen/awesome-rag",
+      "url": "https://github.com/awelist/awesome-rag",
       "description": "Tools, frameworks, and resources for Retrieval-Augmented Generation systems.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3824,7 +3824,7 @@
     },
     {
       "title": "Awesome Rails",
-      "url": "https://github.com/brandonhimpfen/awesome-rails/tree/main",
+      "url": "https://github.com/awelist/awesome-rails/tree/main",
       "description": "A curated list of tools and resources for Ruby on Rails.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -3846,7 +3846,7 @@
     },
     {
       "title": "Awesome Redis",
-      "url": "https://github.com/brandonhimpfen/awesome-redis",
+      "url": "https://github.com/awelist/awesome-redis",
       "description": "A curated list of tools, libraries, and resources for Redis.",
       "category": "Databases",
       "icon": "database",
@@ -3865,7 +3865,7 @@
     },
     {
       "title": "Awesome Reinforcement Learning",
-      "url": "https://github.com/brandonhimpfen/awesome-reinforcement-learning",
+      "url": "https://github.com/awelist/awesome-reinforcement-learning",
       "description": "Tools, frameworks, and research papers for reinforcement learning.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -3887,7 +3887,7 @@
     },
     {
       "title": "Awesome Robotics",
-      "url": "https://github.com/brandonhimpfen/awesome-robotics",
+      "url": "https://github.com/awelist/awesome-robotics",
       "description": "A curated list of tools, frameworks, libraries, and resources for robotics.",
       "category": "Engineering",
       "icon": "precision_manufacturing",
@@ -3900,7 +3900,7 @@
     },
     {
       "title": "Awesome Ruby",
-      "url": "https://github.com/brandonhimpfen/awesome-ruby",
+      "url": "https://github.com/awelist/awesome-ruby",
       "description": "A curated list of awesome Ruby resources, libraries, frameworks, and tips to help you level up your Ruby development skills.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3914,7 +3914,7 @@
     },
     {
       "title": "Awesome Rust",
-      "url": "https://github.com/brandonhimpfen/awesome-rust",
+      "url": "https://github.com/awelist/awesome-rust",
       "description": "A curated list of awesome resources and tips for Rust programming language enthusiasts.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3928,7 +3928,7 @@
     },
     {
       "title": "Awesome SaaS",
-      "url": "https://github.com/brandonhimpfen/awesome-saas",
+      "url": "https://github.com/awelist/awesome-saas",
       "description": "A curated list of tools, frameworks, APIs, platforms, and learning resources for building and operating SaaS products.",
       "category": "Business & Economics",
       "icon": "monitoring",
@@ -3941,7 +3941,7 @@
     },
     {
       "title": "Awesome Scala",
-      "url": "https://github.com/brandonhimpfen/awesome-scala",
+      "url": "https://github.com/awelist/awesome-scala",
       "description": "A curated list of awesome resources and tips for Scala development.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -3955,7 +3955,7 @@
     },
     {
       "title": "Awesome Self Publishing",
-      "url": "https://github.com/brandonhimpfen/awesome-self-publishing",
+      "url": "https://github.com/awelist/awesome-self-publishing",
       "description": "A curated list of awesome tools, resources, communities, and platforms for self-publishing authors.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -3968,7 +3968,7 @@
     },
     {
       "title": "Awesome SEO",
-      "url": "https://github.com/brandonhimpfen/awesome-seo",
+      "url": "https://github.com/awelist/awesome-seo",
       "description": "A curated list of awesome SEO resources and tips to help you improve your website's search engine optimization.",
       "category": "Digital Marketing",
       "icon": "campaign",
@@ -3981,7 +3981,7 @@
     },
     {
       "title": "Awesome Serverless",
-      "url": "https://github.com/brandonhimpfen/awesome-serverless",
+      "url": "https://github.com/awelist/awesome-serverless",
       "description": "A curated list of awesome services, frameworks, tools, and resources for building serverless applications.",
       "category": "Cloud Platforms",
       "icon": "cloud",
@@ -3994,7 +3994,7 @@
     },
     {
       "title": "Awesome Shopify",
-      "url": "https://github.com/brandonhimpfen/awesome-shopify",
+      "url": "https://github.com/awelist/awesome-shopify",
       "description": "A curated list of high-quality resources, tools, apps, and guides for building, customizing, and managing Shopify stores.",
       "category": "Platforms",
       "icon": "apps",
@@ -4007,7 +4007,7 @@
     },
     {
       "title": "Awesome Smart Cities",
-      "url": "https://github.com/brandonhimpfen/awesome-smart-cities",
+      "url": "https://github.com/awelist/awesome-smart-cities",
       "description": "Platforms and systems for managing urban infrastructure and services.",
       "category": "Smart Cities & Urban Tech",
       "icon": "location_city",
@@ -4020,7 +4020,7 @@
     },
     {
       "title": "Awesome Smart Contracts",
-      "url": "https://github.com/brandonhimpfen/awesome-smart-contracts",
+      "url": "https://github.com/awelist/awesome-smart-contracts",
       "description": "Libraries, tools, and frameworks for developing and auditing smart contracts.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -4033,7 +4033,7 @@
     },
     {
       "title": "Awesome Social Media",
-      "url": "https://github.com/brandonhimpfen/awesome-social-media",
+      "url": "https://github.com/awelist/awesome-social-media",
       "description": "A curated list of resources and tips to level up your social media game!",
       "category": "Digital Marketing",
       "icon": "campaign",
@@ -4046,7 +4046,7 @@
     },
     {
       "title": "Awesome Software Architecture",
-      "url": "https://github.com/brandonhimpfen/awesome-software-architecture",
+      "url": "https://github.com/awelist/awesome-software-architecture",
       "description": "A curated list of architectural patterns, frameworks, tools, and resources for designing scalable, maintainable, resilient, and understandable software systems.",
       "category": "Software Development",
       "icon": "integration_instructions",
@@ -4067,7 +4067,7 @@
     },
     {
       "title": "Awesome SQL",
-      "url": "https://github.com/brandonhimpfen/awesome-sql",
+      "url": "https://github.com/awelist/awesome-sql",
       "description": "A curated list of SQL databases, tools, clients, and learning resources.",
       "category": "Databases",
       "icon": "database",
@@ -4086,7 +4086,7 @@
     },
     {
       "title": "Awesome SQLite",
-      "url": "https://github.com/brandonhimpfen/awesome-sqlite",
+      "url": "https://github.com/awelist/awesome-sqlite",
       "description": "A curated list of tools and resources for SQLite.",
       "category": "Databases",
       "icon": "database",
@@ -4105,7 +4105,7 @@
     },
     {
       "title": "Awesome Stablecoins",
-      "url": "https://github.com/brandonhimpfen/awesome-stablecoins",
+      "url": "https://github.com/awelist/awesome-stablecoins",
       "description": "A curated list of stablecoins, infrastructure, tools, and resources for understanding and building with price-stable digital assets across fiat-backed, crypto-backed, and algorithmic models.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -4118,7 +4118,7 @@
     },
     {
       "title": "Awesome Static Website Services",
-      "url": "https://github.com/brandonhimpfen/awesome-static-website-services",
+      "url": "https://github.com/awelist/awesome-static-website-services",
       "description": "A curated list of awesome services, platforms, and tools for building, hosting, and managing static web",
       "category": "Platforms",
       "icon": "apps",
@@ -4131,7 +4131,7 @@
     },
     {
       "title": "Awesome Stripe",
-      "url": "https://github.com/brandonhimpfen/awesome-stripe",
+      "url": "https://github.com/awelist/awesome-stripe",
       "description": "A curated list of tools and integrations for building with Stripe.",
       "category": "Platforms",
       "icon": "apps",
@@ -4144,7 +4144,7 @@
     },
     {
       "title": "Awesome Substack",
-      "url": "https://github.com/brandonhimpfen/awesome-substack",
+      "url": "https://github.com/awelist/awesome-substack",
       "description": "A curated list of awesome tools, tips, guides, and resources for writers, publishers, and creators using Substack.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -4157,7 +4157,7 @@
     },
     {
       "title": "Awesome Supply Chain",
-      "url": "https://github.com/brandonhimpfen/awesome-supply-chain",
+      "url": "https://github.com/awelist/awesome-supply-chain",
       "description": "Platforms and tools for managing supply chains end-to-end.",
       "category": "Logistics & Supply Chain",
       "icon": "local_shipping",
@@ -4178,7 +4178,7 @@
     },
     {
       "title": "Awesome Sustainability",
-      "url": "https://github.com/brandonhimpfen/awesome-sustainability",
+      "url": "https://github.com/awelist/awesome-sustainability",
       "description": "A curated list of tools, projects, frameworks, communities, and resources for building a more sustainable world.",
       "category": "Sustainability and Green Tech",
       "icon": "eco",
@@ -4204,7 +4204,7 @@
     },
     {
       "title": "Awesome Sustainable Agriculture",
-      "url": "https://github.com/brandonhimpfen/awesome-sustainable-agriculture",
+      "url": "https://github.com/awelist/awesome-sustainable-agriculture",
       "description": "Tools and systems for environmentally sustainable farming practices.",
       "category": "Agriculture Tech (AgTech)",
       "icon": "agriculture",
@@ -4225,7 +4225,7 @@
     },
     {
       "title": "Awesome Swarm Drones",
-      "url": "https://github.com/brandonhimpfen/awesome-swarm-drones",
+      "url": "https://github.com/awelist/awesome-swarm-drones",
       "description": "Resources for multi-UAV and coordinated drone systems.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4246,7 +4246,7 @@
     },
     {
       "title": "Awesome Swift",
-      "url": "https://github.com/brandonhimpfen/awesome-swift",
+      "url": "https://github.com/awelist/awesome-swift",
       "description": "A curated list of awesome Swift frameworks, libraries, and resources.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -4260,7 +4260,7 @@
     },
     {
       "title": "Awesome Synthetic Data",
-      "url": "https://github.com/brandonhimpfen/awesome-synthetic-data",
+      "url": "https://github.com/awelist/awesome-synthetic-data",
       "description": "Tools, models, datasets, and resources for generating and applying synthetic data.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -4286,7 +4286,7 @@
     },
     {
       "title": "Awesome Tailwind CSS",
-      "url": "https://github.com/brandonhimpfen/awesome-tailwindcss",
+      "url": "https://github.com/awelist/awesome-tailwindcss",
       "description": "A curated list of awesome tools, components, templates, and resources for Tailwind CSS.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -4308,7 +4308,7 @@
     },
     {
       "title": "Awesome Terraform",
-      "url": "https://github.com/brandonhimpfen/awesome-terraform",
+      "url": "https://github.com/awelist/awesome-terraform",
       "description": "A curated list of awesome Terraform modules, tools, resources, and learning material.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -4322,7 +4322,7 @@
     },
     {
       "title": "Awesome Test Automation",
-      "url": "https://github.com/brandonhimpfen/awesome-test-automation",
+      "url": "https://github.com/awelist/awesome-test-automation",
       "description": "A curated list for automating software testing.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -4336,7 +4336,7 @@
     },
     {
       "title": "Awesome Testing",
-      "url": "https://github.com/brandonhimpfen/awesome-testing",
+      "url": "https://github.com/awelist/awesome-testing",
       "description": "A curated list of testing tools and frameworks.",
       "category": "DevOps and CI/CD",
       "icon": "settings_suggest",
@@ -4350,7 +4350,7 @@
     },
     {
       "title": "Awesome Threat Intelligence",
-      "url": "https://github.com/brandonhimpfen/awesome-threat-intelligence",
+      "url": "https://github.com/awelist/awesome-threat-intelligence",
       "description": "Threat detection and analysis resources.",
       "category": "Privacy, Security & Intelligence",
       "icon": "shield",
@@ -4370,7 +4370,7 @@
     },
     {
       "title": "Awesome Tokenomics",
-      "url": "https://github.com/brandonhimpfen/awesome-tokenomics",
+      "url": "https://github.com/awelist/awesome-tokenomics",
       "description": "A curated list of tools, frameworks, models, and resources for tokenomics.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -4383,7 +4383,7 @@
     },
     {
       "title": "Awesome Travel Blogging",
-      "url": "https://github.com/brandonhimpfen/awesome-travel-blogging",
+      "url": "https://github.com/awelist/awesome-travel-blogging",
       "description": "A curated list of awesome resources, tools, platforms, and tips for travel bloggers.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -4396,7 +4396,7 @@
     },
     {
       "title": "Awesome TypeScript",
-      "url": "https://github.com/brandonhimpfen/awesome-typescript",
+      "url": "https://github.com/awelist/awesome-typescript",
       "description": "A curated list of awesome tools, libraries, frameworks, and resources for TypeScript.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -4410,7 +4410,7 @@
     },
     {
       "title": "Awesome UAV & Drone AI",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-drone-ai",
+      "url": "https://github.com/awelist/awesome-uav-drone-ai",
       "description": "AI, ML, computer vision, and autonomy resources for UAVs, drones, quadcopters, and aerial robotics, including navigation, SLAM, flight control, planning, and perception.",
       "category": "Artificial Intelligence (AI)",
       "icon": "psychology",
@@ -4437,7 +4437,7 @@
     },
     {
       "title": "Awesome UAV Autonomy",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-autonomy",
+      "url": "https://github.com/awelist/awesome-uav-autonomy",
       "description": "A curated list of frameworks, algorithms, datasets, and autonomy stacks for UAV systems.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4462,7 +4462,7 @@
     },
     {
       "title": "Awesome UAV Collision Avoidance Systems",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-collision-avoidance-systems",
+      "url": "https://github.com/awelist/awesome-uav-collision-avoidance-systems",
       "description": "Libraries and datasets for UAV safety.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4487,7 +4487,7 @@
     },
     {
       "title": "Awesome UAV Flight Test Planning",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-flight-test-planning",
+      "url": "https://github.com/awelist/awesome-uav-flight-test-planning",
       "description": "Resources for planning UAV test flights.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4508,7 +4508,7 @@
     },
     {
       "title": "Awesome UAV in Agriculture",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-in-agriculture",
+      "url": "https://github.com/awelist/awesome-uav-in-agriculture",
       "description": "Drone-based systems for monitoring and mapping farmland.",
       "category": "Agriculture Tech (AgTech)",
       "icon": "agriculture",
@@ -4528,7 +4528,7 @@
     },
     {
       "title": "Awesome UAV Root Cause Analysis",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-root-cause-analysis",
+      "url": "https://github.com/awelist/awesome-uav-root-cause-analysis",
       "description": "Case studies and methodologies for UAV failure analysis.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4555,7 +4555,7 @@
     },
     {
       "title": "Awesome UAV Simulation",
-      "url": "https://github.com/brandonhimpfen/awesome-uav-simulation",
+      "url": "https://github.com/awelist/awesome-uav-simulation",
       "description": "A curated list of simulators, frameworks, tools, and resources for UAV simulation.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4576,7 +4576,7 @@
     },
     {
       "title": "Awesome UI Components",
-      "url": "https://github.com/brandonhimpfen/awesome-ui-components",
+      "url": "https://github.com/awelist/awesome-ui-components",
       "description": "A curated list of awesome UI component libraries, frameworks, kits, and resources for building beautiful, reusable user interfaces.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -4590,7 +4590,7 @@
     },
     {
       "title": "Awesome UX",
-      "url": "https://github.com/brandonhimpfen/awesome-ux",
+      "url": "https://github.com/awelist/awesome-ux",
       "description": "A curated list of awesome resources, tools, and guides for improving User Experience (UX) design.",
       "category": "Design & UX",
       "icon": "design_services",
@@ -4603,7 +4603,7 @@
     },
     {
       "title": "Awesome Visual Studio Code",
-      "url": "https://github.com/brandonhimpfen/awesome-vscode",
+      "url": "https://github.com/awelist/awesome-vscode",
       "description": "A curated list of awesome Visual Studio Code extensions, resources, themes, and tools.",
       "category": "Code Editors",
       "icon": "code",
@@ -4616,7 +4616,7 @@
     },
     {
       "title": "Awesome VTOL Drones",
-      "url": "https://github.com/brandonhimpfen/awesome-vtol-drones",
+      "url": "https://github.com/awelist/awesome-vtol-drones",
       "description": "A curated list of resources, research, tools, and companies focused on Vertical Take-Off and Landing (VTOL) drones \u2014 combining multirotor agility with fixed-wing efficiency for advanced UAV applications.",
       "category": "Emerging Tech: Drones & IoT",
       "icon": "flight_takeoff",
@@ -4637,7 +4637,7 @@
     },
     {
       "title": "Awesome Warehouse Management",
-      "url": "https://github.com/brandonhimpfen/awesome-warehouse-management",
+      "url": "https://github.com/awelist/awesome-warehouse-management",
       "description": "Tools for inventory, storage, and fulfillment operations.",
       "category": "Logistics & Supply Chain",
       "icon": "local_shipping",
@@ -4658,7 +4658,7 @@
     },
     {
       "title": "Awesome Wearables & Health Monitoring",
-      "url": "https://github.com/brandonhimpfen/awesome-wearables-health-monitoring",
+      "url": "https://github.com/awelist/awesome-wearables-health-monitoring",
       "description": "Devices and systems for tracking health metrics.",
       "category": "Health & Digital Health",
       "icon": "health_and_safety",
@@ -4671,7 +4671,7 @@
     },
     {
       "title": "Awesome Web Accessibility",
-      "url": "https://github.com/brandonhimpfen/awesome-web-accessibility",
+      "url": "https://github.com/awelist/awesome-web-accessibility",
       "description": "A curated list of awesome resources, tools, and tips to improve web accessibility.",
       "category": "Web Optimization",
       "icon": "speed",
@@ -4684,7 +4684,7 @@
     },
     {
       "title": "Awesome Web Design",
-      "url": "https://github.com/brandonhimpfen/awesome-web-design",
+      "url": "https://github.com/awelist/awesome-web-design",
       "description": "A curated list of awesome resources, tools, books, and inspiration for web designers.",
       "category": "Design & UX",
       "icon": "design_services",
@@ -4697,7 +4697,7 @@
     },
     {
       "title": "Awesome Web Development",
-      "url": "https://github.com/brandonhimpfen/awesome-web-development",
+      "url": "https://github.com/awelist/awesome-web-development",
       "description": "A curated list of frameworks, tools, and learning resources for modern web development.",
       "category": "Web Optimization",
       "icon": "speed",
@@ -4710,7 +4710,7 @@
     },
     {
       "title": "Awesome Web Performance",
-      "url": "https://github.com/brandonhimpfen/awesome-web-performance",
+      "url": "https://github.com/awelist/awesome-web-performance",
       "description": "A curated list of awesome resources, tools, and tips to improve web performance.",
       "category": "Web Optimization",
       "icon": "speed",
@@ -4723,7 +4723,7 @@
     },
     {
       "title": "Awesome Web3",
-      "url": "https://github.com/brandonhimpfen/awesome-web3",
+      "url": "https://github.com/awelist/awesome-web3",
       "description": "A curated list of platforms, protocols, tools, and learning resources for Web3 and the decentralized web.",
       "category": "Cryptocurrency",
       "icon": "currency_bitcoin",
@@ -4736,7 +4736,7 @@
     },
     {
       "title": "Awesome Web3 Development",
-      "url": "https://github.com/brandonhimpfen/awesome-web3-development",
+      "url": "https://github.com/awelist/awesome-web3-development",
       "description": "Tools, frameworks, and resources for building decentralized applications (dApps) using Web3 technologies.",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -4749,7 +4749,7 @@
     },
     {
       "title": "Awesome WordPress",
-      "url": "https://github.com/brandonhimpfen/awesome-wordpress",
+      "url": "https://github.com/awelist/awesome-wordpress",
       "description": "A curated list of resources for WordPress.",
       "category": "Blogging",
       "icon": "edit_note",
@@ -4762,7 +4762,7 @@
     },
     {
       "title": "Awesome WordPress Headless",
-      "url": "https://github.com/brandonhimpfen/awesome-wordpress-headless/tree/main",
+      "url": "https://github.com/awelist/awesome-wordpress-headless/tree/main",
       "description": "A curated list of resources, tools, frameworks, and guides for building headless WordPress websites.",
       "category": "Frameworks",
       "icon": "deployed_code",
@@ -4776,7 +4776,7 @@
     },
     {
       "title": "Awesome X",
-      "url": "https://github.com/brandonhimpfen/awesome-x",
+      "url": "https://github.com/awelist/awesome-x",
       "description": "A curated list of high-quality tools, libraries, resources, and guides for working with X (formerly Twitter).",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -4789,7 +4789,7 @@
     },
     {
       "title": "Awesome YouTube",
-      "url": "https://github.com/brandonhimpfen/awesome-youtube",
+      "url": "https://github.com/awelist/awesome-youtube",
       "description": "A curated list of high-quality tools, resources, guides, and communities for YouTube creators, marketers, and enthusiasts.",
       "category": "Social & Creator Platforms",
       "icon": "groups",
@@ -4802,7 +4802,7 @@
     },
     {
       "title": "Awesome Zero-Knowledge Proofs",
-      "url": "https://github.com/brandonhimpfen/awesome-zero-knowledge-proofs",
+      "url": "https://github.com/awelist/awesome-zero-knowledge-proofs",
       "description": "A curated list of awesome libraries, tools, frameworks, and resources for Zero-Knowledge Proofs (ZKPs).",
       "category": "Decentralized Systems",
       "icon": "hub",
@@ -4815,7 +4815,7 @@
     },
     {
       "title": "Awesome Zig",
-      "url": "https://github.com/brandonhimpfen/awesome-zig",
+      "url": "https://github.com/awelist/awesome-zig",
       "description": "A curated list of tools and learning resources for the Zig programming language.",
       "category": "Programming Languages",
       "icon": "terminal",
@@ -4829,7 +4829,7 @@
     },
     {
       "title": "JavaScript",
-      "url": "https://github.com/brandonhimpfen/awesome-javascript",
+      "url": "https://github.com/awelist/awesome-javascript",
       "description": "A curated list of awesome JavaScript libraries, frameworks, tools, and resources.",
       "category": "Programming Languages",
       "icon": "terminal",
