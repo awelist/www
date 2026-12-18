@@ -1,66 +1,42 @@
 ---
 layout: post
 title: "Welcome to the Awesome Lists Blog"
-description: "Why we added a blog, what it covers, and how it improves discovery across curated awesome lists, categories, and open-source resources."
+description: "Why I added a blog to Awesome Lists, what it will cover, and how documenting curation decisions helps make open-source discovery more reliable."
 date: 2026-01-31 09:00:00 -0500
+author: Brandon Himpfen
 tags: [Updates, Meta]
 ---
 
-Awesome Lists exists for one reason: **better discovery**.
+Awesome Lists exists to solve a straightforward problem: finding good open-source resources without wasting an afternoon sorting through dead repositories, duplicate links, and outdated tutorials.
 
-There’s no shortage of open-source repositories, tools, frameworks, datasets, and learning resources. The challenge is that most of them are scattered across GitHub, buried in bookmarks, or lost behind an endless chain of tabs. Even when you find a good “awesome list,” it is often difficult to compare it against similar lists, understand its scope, or figure out what is truly worth your attention.
+There is no shortage of libraries, frameworks, datasets, and guides on GitHub. The issue is scatter. Useful projects end up spread across dozens of repositories, buried in browser bookmarks, or buried under ten tabs of search results. Even when you land on a solid awesome list, it is rarely obvious how it compares to similar lists, where its boundaries are, or whether anyone has actually pruned it in the last year.
 
-This site was built to make that easier.
-
-It provides a clean way to browse curated awesome lists across topics like programming, AI, cybersecurity, sustainability, web development, science, governance, and more, without turning discovery into a time sink.
+The directory is designed to give you a clean way to browse curated lists across programming, AI, cybersecurity, sustainability, web development, science, governance, and related fields.
 
 ## Why add a blog?
 
-The directory solves one problem: **finding lists**.
+A directory helps you find lists, but it does not explain the decisions behind them.
 
-But over time, another problem becomes obvious: **understanding lists**.
+As the collection grows, those decisions matter more. Knowing what belongs in a category is useful; knowing what was deliberately left out—and why—is often just as important. A curated list is not a static dump of bookmarks. It changes as tools mature, terminology splits into new subfields, and older recommendations stop making sense.
 
-As the collection grows, it becomes more important to document what a category means, how items are chosen, and what changes when a topic matures. A list is not just a set of links. It is a living map of a space. That map evolves as tooling improves, terminology shifts, and new subfields emerge.
+The blog gives me a place to document that editorial layer openly. Instead of just adding more links and hoping the structure speaks for itself, I can write through:
 
-The blog adds that second layer.
+* **Category scope and boundaries:** what a category is meant to cover, what it excludes, and where adjacent categories split.
+* **Curation standards:** what makes a submission worth including, what signals credibility, and the common reasons pull requests or suggestions get turned down.
+* **Overlapping topics:** how to separate closely related ecosystems (such as MLOps versus LLMOps, or general web hosting versus static site infrastructure) without duplicating entries everywhere.
+* **Site updates and roundups:** what was added, reorganized, or removed across the directory, and why.
 
-Instead of only publishing more lists, we can also explain:
+## What to expect here
 
-* why a category exists (and what it excludes)
-* what “good” looks like when evaluating submissions
-* how to interpret overlapping topics (for example, MLOps vs LLMOps)
-* what changed recently and why it matters
+I am keeping the blog practical. Every post should help you either navigate the directory more easily or think more clearly about how open-source curation works. You will mostly see four kinds of posts:
 
-In short, the blog helps turn this site into more than a directory. It becomes a **curation system** you can follow.
+1. **Scope notes** explaining why a category exists and how its boundaries are drawn.
+2. **Standards and contribution guidance** outlining how lists and resources are evaluated so expectations are clear before you open a PR.
+3. **Directory roundups** summarizing new lists, category cleanups, and larger reorganizations.
+4. **Ecosystem explainers** breaking down how a specific space is organized—whether that is AI infrastructure, privacy engineering, sustainability tooling, or open governance.
 
-## What you can expect here
+## Why this helps if you use the site regularly
 
-This blog is intentionally practical. The goal is to improve discovery, reduce noise, and make the ecosystem easier to navigate.
+If you come back to Awesome Lists to check a category or discover a new corner of the ecosystem, the blog gives you context that a card title and one-line description cannot. You can see what changed over time, understand what a category is actually trying to represent, and follow how the directory stays selective as it grows.
 
-You’ll see posts like:
-
-* **Category rationale and scope notes**  
-  What belongs in a category, what doesn’t, and how the boundaries are defined.
-
-* **Curation standards and contribution guidance**  
-  How submissions are evaluated, what makes a resource credible, and what gets rejected (and why).
-
-* **New list announcements and roundups**  
-  Periodic summaries of what’s been added, updated, or reorganized across Awesome Lists.
-
-* **Deeper writeups on themes and ecosystems**  
-  Short explainers on how certain spaces are structured, such as AI infrastructure, privacy engineering, sustainability tooling, or open governance.
-
-## How this helps regular visitors
-
-If you already use Awesome Lists, the blog should make the experience better in a few ways.
-
-First, it makes it easier to track change over time. You will be able to see what is new, what was expanded, and how categories are evolving.
-
-Second, it helps set expectations. When you click into a list, you should have a clearer understanding of what you are looking at, what it covers, and what it is intended to represent.
-
-And third, it strengthens the project’s long-term goal: building a curated, navigable layer above the open-source ecosystem, without turning it into a walled garden.
-
-Thanks for being here.
-
-If you have suggestions, categories you want to see, or strong resources that belong in the collection, keep an eye out for contribution guidance posts. This site will stay community-friendly, but it will remain selective, because curation only works when standards are consistent.
+The site will stay open to community suggestions, but it will not accept everything by default. Curation only works when the standards stay consistent. If you have a list, category, or resource you think belongs here, keep an eye out for the upcoming contribution guidance post—and thanks for reading.

@@ -1,170 +1,73 @@
 ---
 layout: post
 title: "Why Most Curated Lists Become Outdated"
-description: "Curated lists do not become outdated because they are poorly designed. They become outdated because maintaining useful knowledge is an ongoing responsibility. Here's why it happens and how maintainers can build lists that remain valuable over time."
+description: "Curated lists rarely go stale from neglect alone. They go stale because building a list and maintaining one require very different habits."
 date: 2026-07-11 09:00:00 -0500
 author: Brandon Himpfen
 tags: [Curation, Knowledge Management, Maintainership]
 ---
 
-Creating a curated list is exciting. Whether it is a collection of developer tools, learning resources, research papers, design inspiration or open source software, there is real satisfaction in gathering useful resources into a single place that helps others discover them.
+Launching a curated list is the fun part. Whether it is developer tools, learning resources, research papers, or open-source software, putting everything useful into one clean README feels productive right away. People share it, stars climb, contributors open pull requests, and the repo quickly becomes a go-to starting point.
 
-That initial work, however, represents only the beginning.
+Then, a year or two later, the list is still online—and quietly out of date. Some projects are archived. Others pivoted or shut down. Better alternatives have shown up, yet the old defaults sit right at the top. Contributors keep proposing new links while nobody goes back to audit the ones already there.
 
-Many curated lists launch with strong momentum. They are thoughtfully organized, carefully written and shared widely across communities. Contributors submit new resources, GitHub stars accumulate and the repository becomes a trusted destination for people exploring a topic.
+That happens far more often than not, and it is rarely because the maintainer stopped caring. Usually, it comes down to a mismatch between what it takes to *build* a list and what it takes to *keep* it accurate.
 
-Over time, something changes.
+## The job shifts after launch
 
-The list still exists but it no longer reflects the state of the ecosystem it was created to document. Some projects have been abandoned. Others have changed direction or disappeared entirely. Better alternatives have emerged, yet older recommendations remain untouched. New contributors continue suggesting additions while older entries quietly become less relevant.
+When you first build a list, the work is mostly creative: researching options, comparing tools, naming categories, and writing short descriptions. Every commit adds something visible.
 
-This pattern is remarkably common and it is rarely the result of neglect or lack of interest. More often, it reflects a misunderstanding of what curation actually requires.
+Once a list gains traction, the job flips. Instead of hunting for new projects, most of the real work is editorial upkeep: reviewing pull requests, revisiting old picks, pruning dead entries, splitting overgrown categories, and tracking shifts across the ecosystem. It is less about expansion and more about stewardship, and that shift catches a lot of maintainers off guard.
 
-A curated list is not a document that is finished once it is published. It is a living body of knowledge that requires continual attention if it is to remain genuinely useful.
+## Every recommendation ages
 
-## The Work Changes After Publication
+Software moves on whether your README does or not. Languages add native features that replace third-party libraries. Maintainers step away from popular repos. Docs move. APIs change pricing or disappear. Best practices shift.
 
-The skills required to build a curated list are different from the skills required to maintain one.
+An entry that was an obvious pick three years ago might be a bad recommendation today. That does not mean the original call was wrong—it just means recommendations have a shelf life. Every line item in a curated list is a judgment call that eventually needs to be checked again.
 
-During the initial creation phase, the work is largely creative. Maintainers research resources, compare alternatives, define categories, write descriptions and decide what belongs. Progress is visible and rewarding because every addition makes the repository feel more complete.
+## Popularity creates maintenance debt
 
-Once the repository becomes established, however, the nature of the work changes.
+Ironically, the more successful a list becomes, the harder it gets to keep clean. Visibility brings more PRs, more category requests, and more discussion threads. From the outside, that looks like healthy community growth.
 
-Instead of finding new resources, maintainers spend more time evaluating existing ones. They review pull requests, revisit earlier decisions, verify links, remove outdated projects, reorganize categories and respond to changes happening across an entire ecosystem.
+Behind the scenes, every merged link creates future maintenance work. Every new project has to be re-evaluated later. Its description may go stale. Its repo might transfer ownership or go silent. Without a review habit—and the willingness to say no—growth outpaces review, and quality quietly slips.
 
-The work becomes less about expansion and more about stewardship.
+## "Outdated" rarely means "broken"
 
-That transition often catches maintainers by surprise.
+Automated link checkers only catch the obvious stuff: 404s, expired domains, and bad redirects. The harder problem is entries that still load fine but should no longer be recommended:
 
-## Every Recommendation Has an Expiration Date
+* A repository that still exists but has not seen a meaningful commit in years.
+* Documentation that is still online but walks through deprecated installation steps.
+* A library that technically works but has been replaced by a much simpler standard tool.
+* A guide that teaches patterns the community moved past a while ago.
 
-Technology evolves continuously.
+No script can reliably catch those. Deciding whether a resource is still the right pick takes actual domain knowledge and judgment.
 
-Programming languages introduce new features. Frameworks rise and fall in popularity. Libraries become unmaintained. Documentation moves to new domains. Companies discontinue products. APIs change pricing or functionality. Research advances. Best practices improve.
+## Trust comes from editorial restraint
 
-A recommendation that represented an excellent choice several years ago may no longer be the option someone should choose today.
+The internet does not need more links. Search engines find repositories in seconds, package registries sort by downloads, and AI tools can generate a list of twenty tools on demand.
 
-This does not necessarily mean the original recommendation was wrong. It simply reflects the reality that knowledge has a lifespan.
+People still use curated lists because they assume someone actually checked the options, compared alternatives, and made deliberate calls about what deserves attention. Readers are trusting the judgment behind the links, not just the hyperlinks themselves. Once stale projects pile up, that trust erodes—even if half the list is still solid.
 
-Every entry in a curated list should therefore be viewed as a decision that will eventually need to be revisited.
+## Bigger is not better
 
-Maintainers are not simply collecting resources. They are making ongoing judgments about which resources continue to deserve recommendation.
+It is tempting to measure a list by how large it gets: more categories, more entries, more contributors. Those numbers look impressive, but they are a poor proxy for usefulness.
 
-## Success Often Creates New Challenges
+A tight, maintained list of a hundred strong resources beats a sprawling directory of a thousand unchecked links every time. Nobody remembers how many items were on a page; they remember whether they found something worth using.
 
-Ironically, many curated lists become harder to maintain because they become successful.
+## Keeping a list sustainable
 
-As visibility grows, contributors naturally want to participate. Pull requests increase. New categories are proposed. Existing categories expand. Discussions become more complex.
+Long-lived lists usually rely on a few plain habits:
 
-From the outside, this appears to be a healthy sign of community engagement.
+* **Written inclusion criteria:** clear rules make PR reviews faster and less subjective, because maintainers can point to standards instead of personal preference.
+* **Regular pruning:** removing a once-popular project can feel awkward, especially if a regular contributor added it, but a list exists to help today's readers—not to serve as a museum.
+* **Scheduled audits:** even a quick annual pass through each section catches abandoned tools and bloated categories before they get out of hand.
 
-Behind the scenes, however, every accepted contribution creates future maintenance work.
+## The question worth keeping in front of you
 
-Each new project will eventually need to be reviewed again.
+Maintaining a curated list is quieter work than launching one. Nobody celebrates a PR that removes twelve dead repos or merges two overlapping sections, yet that is exactly what keeps a list useful years after its first commit.
 
-Each description may require updating.
+In the end, it comes down to one test asked on a regular schedule:
 
-Each repository may change ownership, become inactive, or disappear entirely.
+**If someone opened this list for the first time today, would these still be the resources I would recommend?**
 
-Growth increases the value of a curated list but it also increases the amount of editorial responsibility required to keep that list trustworthy.
-
-Without a deliberate maintenance strategy, expansion eventually outpaces review.
-
-## Outdated Does Not Always Mean Broken
-
-Broken links are the easiest problems to notice but they are rarely the most significant.
-
-A repository may still exist while receiving no meaningful development.
-
-Documentation may remain online even though it describes outdated installation methods.
-
-A library may technically function while no longer representing current best practice.
-
-An educational resource may still be accessible despite teaching techniques that the community has largely moved beyond.
-
-These situations are more difficult because automated tools cannot easily identify them.
-
-Checking whether a website responds is relatively simple.
-
-Determining whether a recommendation remains the right recommendation requires human judgment.
-
-That judgment is the defining characteristic of good curation.
-
-## Trust Is Built Through Editorial Decisions
-
-People sometimes describe awesome lists as collections of links but that description overlooks what makes them valuable.
-
-The internet already contains millions of links.
-
-Search engines can find repositories in seconds. AI systems can generate lists of tools almost instantly. Package registries can sort projects by downloads or popularity.
-
-What curated lists offer is something fundamentally different.
-
-They communicate that someone has invested time in evaluating resources, comparing alternatives, considering quality and making editorial decisions about what deserves attention.
-
-Readers are not simply trusting the links. 
-
-They are trusting the judgment behind those links.
-
-That trust depends on consistency. When outdated resources accumulate or inactive projects remain recommended for years, confidence gradually declines, even if much of the list is still accurate.
-
-## Bigger Is Not Always Better
-
-There is a natural temptation to measure success by growth.
-
-More categories appear to represent broader coverage.
-
-More resources suggest greater completeness.
-
-More contributors signal stronger community participation.
-
-While these are positive developments, they are not reliable indicators of quality.
-
-A carefully maintained list containing one hundred exceptional resources will often provide more value than a directory containing one thousand entries that have not been reviewed in years.
-
-Readers rarely remember how many links a repository contained.
-
-They remember whether they found something useful.
-
-Maintainers should therefore resist treating expansion as the primary goal. Comprehensive coverage is valuable only when accuracy and relevance can be maintained alongside it.
-
-## Sustainable Curation Requires Clear Standards
-
-Long-lived curated lists rarely succeed through constant expansion alone.
-
-Instead, they establish clear principles that guide future decisions.
-
-Well-defined inclusion criteria make reviews more consistent. Categories remain easier to understand. Contributors develop realistic expectations about what belongs. Decisions become less subjective because maintainers can point to documented standards rather than personal preference.
-
-Equally important is the willingness to remove resources when appropriate.
-
-Removing outdated projects is sometimes uncomfortable, particularly when they were once widely respected or contributed by valued community members. Nevertheless, curation is not simply about preserving history. It is about helping readers make informed decisions in the present.
-
-A recommendation should continue earning its place within the list.
-
-## Stewardship Is the Real Value
-
-Maintaining a curated list is ultimately an act of stewardship.
-
-The goal is not to collect every possible resource, nor is it to create the largest directory on a particular topic.
-
-The goal is to help readers spend less time searching and more time finding resources they can trust.
-
-That responsibility requires continual attention. It means periodically reviewing older recommendations, adapting to changes within an ecosystem, refining organization, improving descriptions and occasionally making difficult decisions about what no longer belongs.
-
-None of this work attracts the same attention as launching a new repository.
-
-It is quieter, slower and often invisible.
-
-Yet it is precisely this ongoing effort that separates a repository that simply exists from one that continues to serve its community for years.
-
-## Looking Forward
-
-The most successful curated lists are not necessarily those that begin with the strongest collection of resources. They are the ones whose maintainers recognize that curation is an ongoing editorial process rather than a one-time publishing event.
-
-Knowledge changes. Technologies evolve. Communities grow. Expectations shift.
-
-A curated list that remains valuable over the long term does so because someone continues asking the same question long after the repository was first published:
-
-**If someone discovered this list today, would these still be the resources I would recommend?**
-
-That question, asked consistently over time, is what keeps curated knowledge relevant. It is also what transforms a simple collection of links into a trusted resource that people return to again and again.
+As long as a maintainer keeps asking that—and acting on the answer—a curated list stays worth bookmarking.
